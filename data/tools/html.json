@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "html-preview",
+    "category": "html",
+    "title": "HTML Preview",
+    "shortDescription": "Paste raw HTML and see a live, sandboxed render instantly.",
+    "icon": "Code",
+    "keywords": ["html preview", "html renderer", "live html editor", "html viewer"],
+    "seo": {
+      "title": "Free Online HTML Preview Tool | ToolsForce",
+      "description": "Paste HTML and preview it live in a sandboxed iframe. Great for quick email/newsletter checks, snippet testing, and debugging markup.",
+      "canonical": "/html/html-preview"
+    },
+    "howToUse": [
+      "Paste or type your HTML into the editor",
+      "The live preview updates as you type",
+      "Copy your HTML or download it as a .html file"
+    ],
+    "features": [
+      "Instant live preview in a sandboxed iframe",
+      "Safe by default — scripts run only inside the sandboxed frame",
+      "Copy and download your HTML in one click",
+      "No signup, no watermark"
+    ],
+    "faq": [
+      { "q": "Is my HTML sent anywhere?", "a": "No. Everything renders locally in your browser inside a sandboxed iframe." },
+      { "q": "Will JavaScript inside my HTML run?", "a": "Yes, inside the sandboxed preview frame only — it cannot access the parent page." }
+    ],
+    "relatedTools": ["image-to-base64", "base64-to-image"],
+    "engineComponent": "HtmlPreviewTool"
+  }
+]

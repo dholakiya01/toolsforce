@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "image-to-base64",
+    "category": "image",
+    "title": "Image to Base64 Converter",
+    "shortDescription": "Convert PNG, JPG, WEBP or GIF images into a Base64-encoded string, entirely in your browser.",
+    "icon": "Image",
+    "keywords": ["image to base64", "base64 converter", "encode image", "image encoder"],
+    "seo": {
+      "title": "Free Image to Base64 Converter Online | ToolsForce",
+      "description": "Convert any image to a Base64 string for free. Fast, secure, browser-based conversion with instant copy and download — no upload to any server.",
+      "canonical": "/image/image-to-base64"
+    },
+    "howToUse": [
+      "Upload or drag & drop an image file",
+      "The Base64 string is generated instantly",
+      "Copy it to your clipboard or download it as a .txt file"
+    ],
+    "features": [
+      "100% client-side — your image never leaves your browser",
+      "Supports PNG, JPG, WEBP and GIF",
+      "One-click copy and download",
+      "No file size gimmicks or watermarks"
+    ],
+    "faq": [
+      { "q": "Is this tool free?", "a": "Yes, completely free with no signup required." },
+      { "q": "Are my images uploaded to a server?", "a": "No. Conversion happens locally in your browser using the FileReader API — nothing is uploaded." },
+      { "q": "What's the maximum file size?", "a": "Since conversion happens in-browser, the practical limit is your device's memory rather than a server rule. Very large images (50MB+) may be slow to encode." }
+    ],
+    "relatedTools": ["base64-to-image", "html-preview"],
+    "engineComponent": "ImageToBase64Tool"
+  },
+  {
+    "slug": "base64-to-image",
+    "category": "image",
+    "title": "Base64 to Image Converter",
+    "shortDescription": "Paste a Base64 string and instantly preview and download it as a real image file.",
+    "icon": "Image",
+    "keywords": ["base64 to image", "base64 decoder", "decode base64 image"],
+    "seo": {
+      "title": "Free Base64 to Image Converter Online | ToolsForce",
+      "description": "Paste a Base64 string and convert it back into a downloadable PNG or JPG image instantly — free, private, and browser-based.",
+      "canonical": "/image/base64-to-image"
+    },
+    "howToUse": [
+      "Paste your Base64 string (with or without the data:image/... prefix)",
+      "Preview renders instantly",
+      "Download the result as an image file"
+    ],
+    "features": [
+      "Accepts raw Base64 or full data URIs",
+      "Instant live preview",
+      "One-click download as PNG",
+      "Nothing is sent to a server"
+    ],
+    "faq": [
+      { "q": "Does the string need the data:image prefix?", "a": "No — paste the raw Base64 and the tool will add a suitable prefix automatically if one is missing." },
+      { "q": "Why does my image not render?", "a": "Double-check the string isn't truncated and doesn't contain extra whitespace or line breaks — both will break decoding." }
+    ],
+    "relatedTools": ["image-to-base64", "html-preview"],
+    "engineComponent": "Base64ToImageTool"
+  }
+]
