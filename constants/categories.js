@@ -13,6 +13,18 @@ export const categories = [
     description: 'Preview, format and debug raw HTML instantly.',
     icon: 'Code',
   },
+  {
+    slug: 'generator',
+    name: 'Generator Tools',
+    description: 'QR codes, barcodes, passwords and more — instant, free, no watermark.',
+    icon: 'AutoAwesome',
+  },
+  {
+    slug: 'business',
+    name: 'Business Tools',
+    description: 'Invoices, quotes and paperwork for freelancers and companies — free, no watermark.',
+    icon: 'Business',
+  },
   // Future categories — no code changes needed elsewhere to add these:
   { slug: 'pdf', name: 'PDF Tools', description: 'Merge, split and convert PDFs.', icon: 'PictureAsPdf' },
   { slug: 'text', name: 'Text Tools', description: 'Format, count and clean up text.', icon: 'TextFields' },

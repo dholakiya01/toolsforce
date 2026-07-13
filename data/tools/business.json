@@ -1,0 +1,57 @@
+[
+    {
+        "slug": "invoice-generator",
+        "category": "business",
+        "title": "Invoice Generator",
+        "shortDescription": "Create a professional invoice with your logo, line items, tax and discount — download as a real PDF in seconds.",
+        "icon": "ReceiptLong",
+        "keywords": [
+            "invoice generator",
+            "free invoice maker",
+            "invoice template",
+            "invoice pdf generator",
+            "billing tool"
+        ],
+        "seo": {
+            "title": "Free Invoice Generator (PDF) — For Freelancers & Businesses | ToolsHub",
+            "description": "Generate a professional invoice with your logo, itemized line items, tax and discount, then download it as a clean PDF. Free forever — most invoicing tools charge for PDF export or add a watermark.",
+            "canonical": "/business/invoice-generator"
+        },
+        "howToUse": [
+            "Add your business details and, optionally, your logo",
+            "Add your client's billing details and invoice dates",
+            "Add line items, then set tax and discount percentages",
+            "Download the finished invoice as a PDF"
+        ],
+        "features": [
+            "Unlimited line items with automatic subtotal, tax and discount calculation",
+            "Upload your own logo — embedded directly in the PDF",
+            "Multi-currency support (USD, EUR, GBP, INR, AUD, CAD)",
+            "Auto-generated invoice numbers and due dates you can edit",
+            "Clean, print-ready PDF — no watermark, no login, no per-invoice fee"
+        ],
+        "faq": [
+            {
+                "q": "Is there a limit on how many invoices I can create?",
+                "a": "No. Generate as many invoices as you need — there's no account, no invoice cap, and no watermark on the PDF."
+            },
+            {
+                "q": "Is my business and client data stored anywhere?",
+                "a": "No. The invoice is built and rendered to PDF entirely in your browser — nothing is uploaded to a server."
+            },
+            {
+                "q": "Can I use my own logo?",
+                "a": "Yes — upload a PNG or JPG and it will be embedded in the top-left corner of the generated PDF."
+            },
+            {
+                "q": "Does it support taxes for my country?",
+                "a": "You can set any tax percentage manually (e.g. GST, VAT, sales tax) — it applies after the discount, which matches how most tax systems calculate it."
+            }
+        ],
+        "relatedTools": [
+            "qr-code-generator",
+            "color-palette-generator"
+        ],
+        "engineComponent": "InvoiceGeneratorTool"
+    }
+]

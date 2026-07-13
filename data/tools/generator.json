@@ -1,0 +1,228 @@
+[
+    {
+        "slug": "qr-code-generator",
+        "category": "generator",
+        "title": "QR Code Generator",
+        "shortDescription": "Turn any link, text, Wi-Fi login or contact card into a downloadable QR code — instantly, for free.",
+        "icon": "QrCode2",
+        "keywords": [
+            "qr code generator",
+            "free qr code",
+            "qr code maker",
+            "generate qr code"
+        ],
+        "seo": {
+            "title": "Free QR Code Generator — No Signup, No Watermark | ToolsHub",
+            "description": "Generate high-resolution QR codes for URLs, text, Wi-Fi or contact info in seconds. Most QR tools charge for HD downloads or add a logo — this one is free, forever.",
+            "canonical": "/generator/qr-code-generator"
+        },
+        "howToUse": [
+            "Type or paste the link or text you want to encode",
+            "Pick a size and color (optional)",
+            "Download the QR code as a PNG, ready to print or share"
+        ],
+        "features": [
+            "High-resolution PNG download — no paywall on quality",
+            "Custom foreground color",
+            "Works for URLs, plain text, Wi-Fi credentials, or anything else",
+            "Generated entirely in your browser — nothing is logged or stored"
+        ],
+        "faq": [
+            {
+                "q": "Do QR codes generated here expire?",
+                "a": "No. This isn't a dynamic/tracking QR code service — it encodes your content directly, so it works forever with no subscription."
+            },
+            {
+                "q": "Is there a resolution limit?",
+                "a": "No. You can generate up to 1000x1000px for free — most competitors charge for HD exports."
+            },
+            {
+                "q": "Can I use these commercially?",
+                "a": "Yes, the generated QR code is yours to use however you like."
+            }
+        ],
+        "relatedTools": [
+            "barcode-generator",
+            "password-generator"
+        ],
+        "engineComponent": "QrCodeGeneratorTool"
+    },
+    {
+        "slug": "barcode-generator",
+        "category": "generator",
+        "title": "Barcode Generator",
+        "shortDescription": "Generate CODE128, EAN-13, UPC and other common barcode formats and download as PNG.",
+        "icon": "Barcode",
+        "keywords": [
+            "barcode generator",
+            "free barcode maker",
+            "generate barcode",
+            "code128",
+            "ean-13"
+        ],
+        "seo": {
+            "title": "Free Barcode Generator (CODE128, EAN-13, UPC) | ToolsHub",
+            "description": "Create scannable barcodes in common retail and inventory formats for free. Download as high-resolution PNG — no per-code fees.",
+            "canonical": "/generator/barcode-generator"
+        },
+        "howToUse": [
+            "Enter the value you want encoded",
+            "Choose a barcode format (CODE128, EAN-13, UPC, etc.)",
+            "Download the barcode as a PNG for labels or packaging"
+        ],
+        "features": [
+            "Supports CODE128, EAN-13, EAN-8, UPC, and CODE39",
+            "Adjustable bar width and height",
+            "Instant PNG download",
+            "No per-code or per-month pricing"
+        ],
+        "faq": [
+            {
+                "q": "Which format should I use?",
+                "a": "CODE128 works for most general-purpose needs. Use EAN-13/UPC specifically for retail products that will be scanned at checkout."
+            },
+            {
+                "q": "Why did my EAN-13 code get rejected?",
+                "a": "EAN-13 requires exactly 12 or 13 digits — the 13th is a checksum the tool can calculate for you."
+            }
+        ],
+        "relatedTools": [
+            "qr-code-generator",
+            "password-generator"
+        ],
+        "engineComponent": "BarcodeGeneratorTool"
+    },
+    {
+        "slug": "password-generator",
+        "category": "generator",
+        "title": "Strong Password Generator",
+        "shortDescription": "Generate cryptographically random, strong passwords with full control over length and character sets.",
+        "icon": "Password",
+        "keywords": [
+            "password generator",
+            "random password",
+            "strong password generator",
+            "secure password"
+        ],
+        "seo": {
+            "title": "Free Strong Password Generator | ToolsHub",
+            "description": "Generate secure, random passwords instantly using your browser's cryptographic randomness. Adjustable length and character sets — free, private, no signup.",
+            "canonical": "/generator/password-generator"
+        },
+        "howToUse": [
+            "Choose your desired password length",
+            "Toggle uppercase, numbers and symbols on or off",
+            "Click generate, then copy the password"
+        ],
+        "features": [
+            "Uses the browser's crypto.getRandomValues (not Math.random)",
+            "Adjustable length from 4 to 64 characters",
+            "Toggle uppercase, lowercase, numbers and symbols independently",
+            "Nothing is transmitted or stored — generated entirely on-device"
+        ],
+        "faq": [
+            {
+                "q": "Are these passwords stored anywhere?",
+                "a": "No. Generation happens locally in your browser using the Web Crypto API — nothing is sent to a server or logged."
+            },
+            {
+                "q": "How long should my password be?",
+                "a": "For most accounts, 16+ characters with mixed case, numbers and symbols is a solid baseline against brute-force attacks."
+            }
+        ],
+        "relatedTools": [
+            "qr-code-generator",
+            "barcode-generator"
+        ],
+        "engineComponent": "PasswordGeneratorTool"
+    },
+    {
+        "slug": "esignature-generator",
+        "category": "generator",
+        "title": "E-Signature Generator",
+        "shortDescription": "Draw a signature with your mouse or finger, or type your name in a signature font — download as a transparent PNG.",
+        "icon": "Draw",
+        "keywords": [
+            "esignature generator",
+            "e-signature maker",
+            "online signature",
+            "draw signature",
+            "type signature"
+        ],
+        "seo": {
+            "title": "Free E-Signature Generator — Draw or Type | ToolsHub",
+            "description": "Create a signature by drawing it or typing your name in a signature font, then download it as a transparent PNG. Free alternative to paid e-signature tools.",
+            "canonical": "/generator/esignature-generator"
+        },
+        "howToUse": [
+            "Choose Draw or Type",
+            "Draw with your mouse/finger, or type your name and pick a font",
+            "Download your signature as a transparent PNG"
+        ],
+        "features": [
+            "Draw mode works with mouse, trackpad and touch screens",
+            "Type mode with multiple signature-style fonts",
+            "Transparent background PNG — drops cleanly onto any document",
+            "Nothing is uploaded — the signature is generated on your device"
+        ],
+        "faq": [
+            {
+                "q": "Is the downloaded signature legally binding?",
+                "a": "This tool creates a signature image only. Whether an image-based signature is legally valid depends on your document and jurisdiction — check with the platform or counterparty you're sending it to."
+            },
+            {
+                "q": "Does the background stay transparent?",
+                "a": "Yes, the PNG is exported with a transparent background so it can be placed on top of any document."
+            }
+        ],
+        "relatedTools": [
+            "qr-code-generator",
+            "color-palette-generator"
+        ],
+        "engineComponent": "EsignatureGeneratorTool"
+    },
+    {
+        "slug": "color-palette-generator",
+        "category": "generator",
+        "title": "Color Palette Generator",
+        "shortDescription": "Generate harmonious 5-color palettes from a base color, lock the ones you like, and export as hex codes or a PNG strip.",
+        "icon": "Palette",
+        "keywords": [
+            "color palette generator",
+            "color scheme generator",
+            "palette maker",
+            "hex color generator"
+        ],
+        "seo": {
+            "title": "Free Color Palette Generator | ToolsHub",
+            "description": "Generate harmonious color palettes instantly, lock favorite colors, and export hex codes or a downloadable PNG swatch strip — free, no signup.",
+            "canonical": "/generator/color-palette-generator"
+        },
+        "howToUse": [
+            "Click Generate for a new 5-color palette",
+            "Lock any colors you want to keep",
+            "Copy individual hex codes or download the full palette as a PNG"
+        ],
+        "features": [
+            "Harmonious palettes built from color theory (analogous + complementary hue spread)",
+            "Lock individual colors while regenerating the rest",
+            "One-click hex copy per color",
+            "Download the full palette as a PNG strip"
+        ],
+        "faq": [
+            {
+                "q": "How are the palettes generated?",
+                "a": "Each palette starts from a base hue and spreads four more colors around the color wheel using analogous and complementary offsets, varying saturation and lightness for contrast."
+            },
+            {
+                "q": "Can I start from my own brand color?",
+                "a": "Yes — pick a base color with the color picker and generate around it."
+            }
+        ],
+        "relatedTools": [
+            "esignature-generator",
+            "qr-code-generator"
+        ],
+        "engineComponent": "ColorPaletteGeneratorTool"
+    }
+]

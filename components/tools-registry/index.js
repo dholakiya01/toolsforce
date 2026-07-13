@@ -6,4 +6,10 @@ export const toolRegistry = {
   ImageToBase64Tool: dynamic(() => import('./image-to-base64/ImageToBase64Tool')),
   Base64ToImageTool: dynamic(() => import('./base64-to-image/Base64ToImageTool')),
   HtmlPreviewTool: dynamic(() => import('./html-preview/HtmlPreviewTool')),
+  QrCodeGeneratorTool: dynamic(() => import('./qr-code-generator/QrCodeGeneratorTool')),
+  BarcodeGeneratorTool: dynamic(() => import('./barcode-generator/BarcodeGeneratorTool')),
+  PasswordGeneratorTool: dynamic(() => import('./password-generator/PasswordGeneratorTool')),
+  EsignatureGeneratorTool: dynamic(() => import('./esignature-generator/EsignatureGeneratorTool')),
+  ColorPaletteGeneratorTool: dynamic(() => import('./color-palette-generator/ColorPaletteGeneratorTool')),
+  InvoiceGeneratorTool: dynamic(() => import('./invoice-generator/InvoiceGeneratorTool')),
 };
