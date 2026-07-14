@@ -1,0 +1,97 @@
+[
+    {
+        "slug": "text-to-speech",
+        "category": "audio",
+        "title": "Text to Speech",
+        "shortDescription": "Paste any text and have your browser read it aloud — pick a voice, adjust speed and pitch.",
+        "icon": "RecordVoiceOver",
+        "keywords": [
+            "text to speech",
+            "tts",
+            "text to speech online free",
+            "read aloud tool"
+        ],
+        "seo": {
+            "title": "Free Text to Speech (TTS) Tool — Read Text Aloud | ToolsHub",
+            "description": "Paste any text and have it read aloud instantly using your browser's built-in voices. Adjust speed and pitch — free, no signup, no per-character pricing.",
+            "canonical": "/audio/text-to-speech"
+        },
+        "howToUse": [
+            "Paste or type the text you want read aloud",
+            "Pick a voice, and adjust speed and pitch",
+            "Press Play — pause, resume or stop anytime"
+        ],
+        "features": [
+            "Uses your browser's built-in voices — no upload, no API key",
+            "Adjustable speed and pitch",
+            "Play, pause, resume and stop controls",
+            "Works entirely offline once the page has loaded"
+        ],
+        "faq": [
+            {
+                "q": "Is any text sent to a server?",
+                "a": "No — this uses the Web Speech API built into your browser, so your text never leaves your device."
+            },
+            {
+                "q": "Why do I only see a few voices?",
+                "a": "Available voices depend on your operating system and browser. Chrome and Edge on desktop typically offer the widest selection."
+            },
+            {
+                "q": "Can I download the audio as an MP3?",
+                "a": "Not yet — browsers only expose synthesized speech as live playback, not as an exportable audio file."
+            }
+        ],
+        "relatedTools": [
+            "speech-to-text"
+        ],
+        "engineComponent": "TextToSpeechTool"
+    },
+    {
+        "slug": "speech-to-text",
+        "category": "audio",
+        "title": "Speech to Text",
+        "shortDescription": "Speak into your microphone and watch your words appear as text in real time.",
+        "icon": "Mic",
+        "keywords": [
+            "speech to text",
+            "voice to text",
+            "dictation tool",
+            "voice typing free"
+        ],
+        "seo": {
+            "title": "Free Speech to Text (Voice Typing) Tool | ToolsHub",
+            "description": "Turn your voice into text in real time using your browser's built-in speech recognition. Multiple languages, live transcript, free copy and download.",
+            "canonical": "/audio/speech-to-text"
+        },
+        "howToUse": [
+            "Choose your spoken language",
+            "Click Start listening and allow microphone access",
+            "Speak naturally — your words appear as text live",
+            "Copy or download the transcript when you're done"
+        ],
+        "features": [
+            "Real-time transcription as you speak",
+            "Supports multiple languages",
+            "Copy or download the transcript as a .txt file",
+            "Uses your browser's native speech recognition — no account required"
+        ],
+        "faq": [
+            {
+                "q": "Is my voice recorded or uploaded by this site?",
+                "a": "No — this tool itself never stores or uploads your audio. Transcription is handled by your browser's built-in speech recognition engine."
+            },
+            {
+                "q": "Which browsers support this?",
+                "a": "Chrome and Edge have the best support. Firefox and Safari have limited or no support for the SpeechRecognition API at the time of writing."
+            },
+            {
+                "q": "Why did it stop listening on its own?",
+                "a": "Some browsers automatically stop after a pause in speech. Click Start listening again to continue."
+            }
+        ],
+        "relatedTools": [
+            "text-to-speech"
+        ],
+        "engineComponent": "SpeechToTextTool"
+    }
+]

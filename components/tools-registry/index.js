@@ -12,4 +12,7 @@ export const toolRegistry = {
   EsignatureGeneratorTool: dynamic(() => import('./esignature-generator/EsignatureGeneratorTool')),
   ColorPaletteGeneratorTool: dynamic(() => import('./color-palette-generator/ColorPaletteGeneratorTool')),
   InvoiceGeneratorTool: dynamic(() => import('./invoice-generator/InvoiceGeneratorTool')),
+  DataVisualizationTool: dynamic(() => import('./data-visualization/DataVisualizationTool')),
+  // TextToSpeechTool: dynamic(() => import('./text-to-speech/TextToSpeechTool')),
+  // SpeechToTextTool: dynamic(() => import('./speech-to-text/SpeechToTextTool')),
 };

@@ -25,11 +25,23 @@ export const categories = [
     description: 'Invoices, quotes and paperwork for freelancers and companies — free, no watermark.',
     icon: 'Business',
   },
+  {
+    slug: 'data',
+    name: 'Data Tools',
+    description: 'Turn spreadsheets into charts and other data utilities — free, in your browser.',
+    icon: 'BarChart',
+  },
+  {
+    slug: 'audio',
+    name: 'Audio Tools',
+    description: 'Text to speech and speech to text, powered by your browser — free, no upload.',
+    icon: 'Mic',
+  },
   // Future categories — no code changes needed elsewhere to add these:
-  { slug: 'pdf', name: 'PDF Tools', description: 'Merge, split and convert PDFs.', icon: 'PictureAsPdf' },
-  { slug: 'text', name: 'Text Tools', description: 'Format, count and clean up text.', icon: 'TextFields' },
-  { slug: 'code', name: 'Code Tools', description: 'Format and validate code snippets.', icon: 'Terminal' },
-  { slug: 'seo', name: 'SEO Tools', description: 'Audit and improve on-page SEO.', icon: 'TrendingUp' },
+  // { slug: 'pdf', name: 'PDF Tools', description: 'Merge, split and convert PDFs.', icon: 'PictureAsPdf' },
+  // { slug: 'text', name: 'Text Tools', description: 'Format, count and clean up text.', icon: 'TextFields' },
+  // { slug: 'code', name: 'Code Tools', description: 'Format and validate code snippets.', icon: 'Terminal' },
+  // { slug: 'seo', name: 'SEO Tools', description: 'Audit and improve on-page SEO.', icon: 'TrendingUp' },
 ];
 
 export function getCategoryBySlug(slug) {

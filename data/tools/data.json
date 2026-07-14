@@ -1,0 +1,58 @@
+[
+    {
+        "slug": "excel-chart-generator",
+        "category": "data",
+        "title": "Excel & CSV Chart Generator",
+        "shortDescription": "Upload an Excel (.xlsx) or CSV file and turn any column into a bar, line, area or pie chart — no software required.",
+        "icon": "BarChart",
+        "keywords": [
+            "excel to chart",
+            "csv to chart",
+            "data visualization tool",
+            "spreadsheet chart generator",
+            "excel chart maker"
+        ],
+        "seo": {
+            "title": "Free Excel to Chart Generator — Visualize Spreadsheet Data | ToolsHub",
+            "description": "Upload an Excel or CSV file and instantly generate bar, line, area or pie charts from your data. No Excel license, no macros, no software install — everything runs in your browser.",
+            "canonical": "/data/excel-chart-generator"
+        },
+        "howToUse": [
+            "Upload your .xlsx, .xls or .csv file",
+            "Pick your X-axis column and one or more numeric Y-axis columns",
+            "Choose a chart type — bar, line, area or pie",
+            "Download the chart as a high-resolution PNG"
+        ],
+        "features": [
+            "Reads .xlsx, .xls and .csv files directly in your browser",
+            "4 chart types: bar, line, area and pie",
+            "Plot multiple numeric columns at once on bar, line and area charts",
+            "Automatic detection of which columns are numeric",
+            "High-resolution PNG export",
+            "Nothing is uploaded to a server — your spreadsheet never leaves your device"
+        ],
+        "faq": [
+            {
+                "q": "Do you store my spreadsheet data?",
+                "a": "No. Parsing and charting happen entirely in your browser using JavaScript — the file is never uploaded anywhere."
+            },
+            {
+                "q": "What file formats are supported?",
+                "a": "xlsx, xls and csv. The tool reads the first sheet of your workbook."
+            },
+            {
+                "q": "Why don't I see my column in the axis picker?",
+                "a": "Make sure the first row of your sheet contains column headers — that row is used to name each column."
+            },
+            {
+                "q": "Can I plot more than one series at once?",
+                "a": "Yes — for bar, line and area charts you can select multiple numeric columns and they'll render as separate series on the same chart."
+            }
+        ],
+        "relatedTools": [
+            "invoice-generator",
+            "qr-code-generator"
+        ],
+        "engineComponent": "DataVisualizationTool"
+    }
+]
