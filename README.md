@@ -8,6 +8,7 @@ A working slice of the ToolsForce architecture, implementing:
 - **QR Code Generator** — `/generator/qr-code-generator`
 - **Barcode Generator** (CODE128, EAN-13, EAN-8, UPC, CODE39) — `/generator/barcode-generator`
 - **Strong Password Generator** — `/generator/password-generator`
+- **Bussiness Invoice Generator** — `/business/invoice-generator`
 
 Everything follows the data-driven, reusable-component architecture agreed on earlier:
 one `app/[category]/[tool]/page.jsx` template renders every tool, driven entirely by
