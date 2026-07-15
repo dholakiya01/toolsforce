@@ -9,6 +9,13 @@ A working slice of the ToolsForce architecture, implementing:
 - **Barcode Generator** (CODE128, EAN-13, EAN-8, UPC, CODE39) — `/generator/barcode-generator`
 - **Strong Password Generator** — `/generator/password-generator`
 - **Bussiness Invoice Generator** — `/business/invoice-generator`
+- **Text to Speech** — `/audio/text-to-speech`
+- **Speech to Text** — `/audio/speech-to-text`
+- **Json Formatter** — `/code/json-formatter`
+- **JSON to TypeScript** — `/code/json-to-typescript`
+- **JSON to MongoDB Schema** — `/code/json-to-mongodb-schema`
+- **JSON to SQL** — `/code/json-to-sql`
+- **Excel & CSV Chart Generator** — `/data/excel-chart-generator`
 
 Everything follows the data-driven, reusable-component architecture agreed on earlier:
 one `app/[category]/[tool]/page.jsx` template renders every tool, driven entirely by
