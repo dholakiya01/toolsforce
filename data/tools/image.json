@@ -5,7 +5,12 @@
     "title": "Image to Base64 Converter",
     "shortDescription": "Convert PNG, JPG, WEBP or GIF images into a Base64-encoded string, entirely in your browser.",
     "icon": "Image",
-    "keywords": ["image to base64", "base64 converter", "encode image", "image encoder"],
+    "keywords": [
+      "image to base64",
+      "base64 converter",
+      "encode image",
+      "image encoder"
+    ],
     "seo": {
       "title": "Free Image to Base64 Converter Online | ToolsForce",
       "description": "Convert any image to a Base64 string for free. Fast, secure, browser-based conversion with instant copy and download — no upload to any server.",
@@ -23,11 +28,23 @@
       "No file size gimmicks or watermarks"
     ],
     "faq": [
-      { "q": "Is this tool free?", "a": "Yes, completely free with no signup required." },
-      { "q": "Are my images uploaded to a server?", "a": "No. Conversion happens locally in your browser using the FileReader API — nothing is uploaded." },
-      { "q": "What's the maximum file size?", "a": "Since conversion happens in-browser, the practical limit is your device's memory rather than a server rule. Very large images (50MB+) may be slow to encode." }
+      {
+        "q": "Is this tool free?",
+        "a": "Yes, completely free with no signup required."
+      },
+      {
+        "q": "Are my images uploaded to a server?",
+        "a": "No. Conversion happens locally in your browser using the FileReader API — nothing is uploaded."
+      },
+      {
+        "q": "What's the maximum file size?",
+        "a": "Since conversion happens in-browser, the practical limit is your device's memory rather than a server rule. Very large images (50MB+) may be slow to encode."
+      }
     ],
-    "relatedTools": ["base64-to-image", "html-preview"],
+    "relatedTools": [
+      "base64-to-image",
+      "html-preview"
+    ],
     "engineComponent": "ImageToBase64Tool"
   },
   {
@@ -36,7 +53,11 @@
     "title": "Base64 to Image Converter",
     "shortDescription": "Paste a Base64 string and instantly preview and download it as a real image file.",
     "icon": "Image",
-    "keywords": ["base64 to image", "base64 decoder", "decode base64 image"],
+    "keywords": [
+      "base64 to image",
+      "base64 decoder",
+      "decode base64 image"
+    ],
     "seo": {
       "title": "Free Base64 to Image Converter Online | ToolsForce",
       "description": "Paste a Base64 string and convert it back into a downloadable PNG or JPG image instantly — free, private, and browser-based.",
@@ -54,10 +75,69 @@
       "Nothing is sent to a server"
     ],
     "faq": [
-      { "q": "Does the string need the data:image prefix?", "a": "No — paste the raw Base64 and the tool will add a suitable prefix automatically if one is missing." },
-      { "q": "Why does my image not render?", "a": "Double-check the string isn't truncated and doesn't contain extra whitespace or line breaks — both will break decoding." }
+      {
+        "q": "Does the string need the data:image prefix?",
+        "a": "No — paste the raw Base64 and the tool will add a suitable prefix automatically if one is missing."
+      },
+      {
+        "q": "Why does my image not render?",
+        "a": "Double-check the string isn't truncated and doesn't contain extra whitespace or line breaks — both will break decoding."
+      }
     ],
-    "relatedTools": ["image-to-base64", "html-preview"],
+    "relatedTools": [
+      "image-to-base64",
+      "html-preview"
+    ],
     "engineComponent": "Base64ToImageTool"
+  },
+  {
+    "slug": "image-converter",
+    "category": "image",
+    "title": "Image Format Converter",
+    "shortDescription": "Convert images between PNG, JPG and WEBP, with control over quality and output size — entirely in your browser.",
+    "icon": "Image",
+    "keywords": [
+      "image converter",
+      "png to jpg",
+      "jpg to png",
+      "webp converter",
+      "convert image format online"
+    ],
+    "seo": {
+      "title": "Free Image Format Converter (PNG, JPG, WEBP) | ToolsHub",
+      "description": "Convert images between PNG, JPG and WEBP for free. Adjust quality and resize before converting — no upload, no watermark, no software install.",
+      "canonical": "/image/image-converter"
+    },
+    "howToUse": [
+      "Upload an image",
+      "Choose the output format — PNG, JPG or WEBP",
+      "Adjust quality and, optionally, resize it",
+      "Convert and download the result"
+    ],
+    "features": [
+      "Convert between PNG, JPG and WEBP",
+      "Adjustable quality for JPG/WEBP output",
+      "Optional resize with aspect-ratio lock",
+      "Runs entirely in your browser — nothing is uploaded"
+    ],
+    "faq": [
+      {
+        "q": "Is my image uploaded to a server?",
+        "a": "No — conversion happens locally using the browser's Canvas API."
+      },
+      {
+        "q": "Why is there no quality slider for PNG?",
+        "a": "PNG is a lossless format, so there's no quality setting — only JPG and WEBP support it."
+      },
+      {
+        "q": "Can I resize and convert at the same time?",
+        "a": "Yes, set a new width/height (with aspect ratio locked if you like) before converting."
+      }
+    ],
+    "relatedTools": [
+      "image-to-base64",
+      "base64-to-image"
+    ],
+    "engineComponent": "ImageConverterTool"
   }
 ]

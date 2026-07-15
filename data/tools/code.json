@@ -151,5 +151,47 @@
             "json-formatter"
         ],
         "engineComponent": "JsonToSqlTableTool"
+    },
+    {
+        "slug": "json-to-excel",
+        "category": "code",
+        "title": "JSON to Excel",
+        "shortDescription": "Convert JSON into an Excel file with inferred column types.",
+        "icon": "TableChart",
+        "keywords": [
+            "json to excel",
+            "json to create excel"
+        ],
+        "seo": {
+            "title": "Free JSON to Excel Table Generator | ToolsHub",
+            "description": "Paste JSON and generate a Excel table with inferred column types. Free, instant, no signup.",
+            "canonical": "/code/json-to-excel"
+        },
+        "howToUse": [
+            "Paste or drag-and-drop your JSON data",
+            "Configure export settings (filename, sheet name, object flattening)",
+            "Download your generated Excel (.xlsx) or CSV file"
+        ],
+        "features": [
+            "Download as Microsoft Excel (.xlsx) and CSV format",
+            "Option to flatten nested JSON properties into individual columns",
+            "Auto-detection of nested arrays for targeted tabular extraction",
+            "Provides an interactive scrollable table preview of the output"
+        ],
+        "faq": [
+            {
+                "q": "How does the tool handle nested JSON objects?",
+                "a": "With 'Flatten Nested Objects' checked, nested structures are flattened into dot-notated columns (like user.name). If unchecked, nested objects are serialized as stringified JSON."
+            },
+            {
+                "q": "Can I convert JSON files directly?",
+                "a": "Yes, you can drag and drop any .json file into the upload zone to import and convert it instantly."
+            }
+        ],
+        "relatedTools": [
+            "json-to-mongodb-schema",
+            "json-formatter"
+        ],
+        "engineComponent": "JsonToExcelTool"
     }
 ]
