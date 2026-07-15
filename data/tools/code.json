@@ -1,0 +1,155 @@
+[
+    {
+        "slug": "json-formatter",
+        "category": "code",
+        "title": "JSON Formatter",
+        "shortDescription": "Format, validate and minify JSON instantly, with clear error messages.",
+        "icon": "DataObject",
+        "keywords": [
+            "json formatter",
+            "json validator",
+            "json beautifier",
+            "json minifier"
+        ],
+        "seo": {
+            "title": "Free JSON Formatter & Validator | ToolsHub",
+            "description": "Format, validate and minify JSON online for free. Instant error messages, adjustable indentation, copy and download.",
+            "canonical": "/code/json-formatter"
+        },
+        "howToUse": [
+            "Paste your JSON",
+            "Pick 2, 4 or tab indentation",
+            "Copy or download the formatted output"
+        ],
+        "features": [
+            "Instant validation with clear error messages",
+            "Format or minify with one click",
+            "Adjustable indentation"
+        ],
+        "faq": [
+            {
+                "q": "Is my JSON uploaded anywhere?",
+                "a": "No, formatting happens entirely in your browser."
+            }
+        ],
+        "relatedTools": [
+            "json-to-typescript",
+            "json-to-sql-table"
+        ],
+        "engineComponent": "JsonFormatterTool"
+    },
+    {
+        "slug": "json-to-typescript",
+        "category": "code",
+        "title": "JSON to TypeScript",
+        "shortDescription": "Convert any JSON object into TypeScript interfaces, including nested types.",
+        "icon": "Code",
+        "keywords": [
+            "json to typescript",
+            "json to interface",
+            "typescript type generator"
+        ],
+        "seo": {
+            "title": "Free JSON to TypeScript Interface Generator | ToolsHub",
+            "description": "Paste JSON and generate TypeScript interfaces automatically, including nested objects and arrays. Free, instant, no signup.",
+            "canonical": "/code/json-to-typescript"
+        },
+        "howToUse": [
+            "Paste your JSON",
+            "Set a root interface name",
+            "Copy or download the generated .ts file"
+        ],
+        "features": [
+            "Handles nested objects and arrays",
+            "Generates separate interfaces for nested shapes",
+            "Copy or download as .ts"
+        ],
+        "faq": [
+            {
+                "q": "Does it handle nested objects?",
+                "a": "Yes, each nested object gets its own named interface."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-to-mongodb-schema"
+        ],
+        "engineComponent": "JsonToTypescriptTool"
+    },
+    {
+        "slug": "json-to-mongodb-schema",
+        "category": "code",
+        "title": "JSON to MongoDB Schema",
+        "shortDescription": "Convert JSON into a ready-to-use Mongoose schema definition.",
+        "icon": "Storage",
+        "keywords": [
+            "json to mongodb schema",
+            "json to mongoose schema",
+            "mongoose schema generator"
+        ],
+        "seo": {
+            "title": "Free JSON to MongoDB (Mongoose) Schema Generator | ToolsHub",
+            "description": "Paste JSON and generate a Mongoose schema instantly, with automatic type and date detection. Free, no signup.",
+            "canonical": "/code/json-to-mongodb-schema"
+        },
+        "howToUse": [
+            "Paste your JSON",
+            "Set a model name",
+            "Copy the generated Mongoose schema"
+        ],
+        "features": [
+            "Auto-detects Date strings",
+            "Handles nested objects and arrays",
+            "Ready-to-paste Mongoose code"
+        ],
+        "faq": [
+            {
+                "q": "Does it detect dates?",
+                "a": "Yes, ISO date strings are automatically mapped to the Date type."
+            }
+        ],
+        "relatedTools": [
+            "json-to-typescript",
+            "json-to-sql-table"
+        ],
+        "engineComponent": "JsonToMongodbSchemaTool"
+    },
+    {
+        "slug": "json-to-sql-table",
+        "category": "code",
+        "title": "JSON to SQL Table",
+        "shortDescription": "Convert JSON into a CREATE TABLE SQL statement with inferred column types.",
+        "icon": "TableChart",
+        "keywords": [
+            "json to sql",
+            "json to create table",
+            "json to mysql schema"
+        ],
+        "seo": {
+            "title": "Free JSON to SQL Table Generator | ToolsHub",
+            "description": "Paste JSON and generate a CREATE TABLE SQL statement with inferred column types. Free, instant, no signup.",
+            "canonical": "/code/json-to-sql-table"
+        },
+        "howToUse": [
+            "Paste your JSON",
+            "Set a table name",
+            "Copy the generated CREATE TABLE statement"
+        ],
+        "features": [
+            "Infers INT, DECIMAL, VARCHAR, DATETIME and BOOLEAN types",
+            "Nested objects/arrays map to JSON columns",
+            "Adds an auto-increment primary key"
+        ],
+        "faq": [
+            {
+                "q": "What happens to nested objects?",
+                "a": "They're stored as a JSON column, since SQL tables are flat."
+            }
+        ],
+        "relatedTools": [
+            "json-to-mongodb-schema",
+            "json-formatter"
+        ],
+        "engineComponent": "JsonToSqlTableTool"
+    }
+]

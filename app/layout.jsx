@@ -1,4 +1,5 @@
 import { Space_Grotesk, Inter, JetBrains_Mono } from 'next/font/google';
+import Script from 'next/script';
 import './globals.css';
 import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
@@ -18,6 +19,15 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${display.variable} ${body.variable} ${mono.variable} font-body bg-base text-ink antialiased`}>
+        {/* Google tag (gtag.js) */}
+        <Script src="https://www.googletagmanager.com/gtag/js?id=G-ZWC74G21XW" />
+        <Script>
+          {`window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+ 
+            gtag('config', 'G-ZWC74G21XW');`}
+        </Script>
         <Header />
         <main className="min-h-screen">{children}</main>
         <Footer />

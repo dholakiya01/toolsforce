@@ -12,7 +12,7 @@
             "generate qr code"
         ],
         "seo": {
-            "title": "Free QR Code Generator — No Signup, No Watermark | ToolsHub",
+            "title": "Free QR Code Generator — No Signup, No Watermark | ToolsForce",
             "description": "Generate high-resolution QR codes for URLs, text, Wi-Fi or contact info in seconds. Most QR tools charge for HD downloads or add a logo — this one is free, forever.",
             "canonical": "/generator/qr-code-generator"
         },
@@ -61,7 +61,7 @@
             "ean-13"
         ],
         "seo": {
-            "title": "Free Barcode Generator (CODE128, EAN-13, UPC) | ToolsHub",
+            "title": "Free Barcode Generator (CODE128, EAN-13, UPC) | ToolsForce",
             "description": "Create scannable barcodes in common retail and inventory formats for free. Download as high-resolution PNG — no per-code fees.",
             "canonical": "/generator/barcode-generator"
         },
@@ -105,7 +105,7 @@
             "secure password"
         ],
         "seo": {
-            "title": "Free Strong Password Generator | ToolsHub",
+            "title": "Free Strong Password Generator | ToolsForce",
             "description": "Generate secure, random passwords instantly using your browser's cryptographic randomness. Adjustable length and character sets — free, private, no signup.",
             "canonical": "/generator/password-generator"
         },
@@ -150,7 +150,7 @@
             "type signature"
         ],
         "seo": {
-            "title": "Free E-Signature Generator — Draw or Type | ToolsHub",
+            "title": "Free E-Signature Generator — Draw or Type | ToolsForce",
             "description": "Create a signature by drawing it or typing your name in a signature font, then download it as a transparent PNG. Free alternative to paid e-signature tools.",
             "canonical": "/generator/esignature-generator"
         },
@@ -194,7 +194,7 @@
             "hex color generator"
         ],
         "seo": {
-            "title": "Free Color Palette Generator | ToolsHub",
+            "title": "Free Color Palette Generator | ToolsForce",
             "description": "Generate harmonious color palettes instantly, lock favorite colors, and export hex codes or a downloadable PNG swatch strip — free, no signup.",
             "canonical": "/generator/color-palette-generator"
         },

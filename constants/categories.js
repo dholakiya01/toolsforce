@@ -37,6 +37,12 @@ export const categories = [
     description: 'Text to speech and speech to text, powered by your browser — free, no upload.',
     icon: 'Mic',
   },
+  {
+    slug: 'code',
+    name: 'Developer Tools',
+    description: 'Developer tools for programmers and developers — free, no upload.',
+    icon: 'Code',
+  },
   // Future categories — no code changes needed elsewhere to add these:
   // { slug: 'pdf', name: 'PDF Tools', description: 'Merge, split and convert PDFs.', icon: 'PictureAsPdf' },
   // { slug: 'text', name: 'Text Tools', description: 'Format, count and clean up text.', icon: 'TextFields' },

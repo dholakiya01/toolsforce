@@ -13,6 +13,10 @@ export const toolRegistry = {
   ColorPaletteGeneratorTool: dynamic(() => import('./color-palette-generator/ColorPaletteGeneratorTool')),
   InvoiceGeneratorTool: dynamic(() => import('./invoice-generator/InvoiceGeneratorTool')),
   DataVisualizationTool: dynamic(() => import('./data-visualization/DataVisualizationTool')),
-  // TextToSpeechTool: dynamic(() => import('./text-to-speech/TextToSpeechTool')),
-  // SpeechToTextTool: dynamic(() => import('./speech-to-text/SpeechToTextTool')),
+  TextToSpeechTool: dynamic(() => import('./text-to-speech/TextToSpeechTool')),
+  SpeechToTextTool: dynamic(() => import('./speech-to-text/SpeechToTextTool')),
+  JsonFormatterTool: dynamic(() => import('./json-formatter/JsonFormatterTool')),
+  JsonToTypescriptTool: dynamic(() => import('./json-to-typescript/JsonToTypescriptTool.jsx')),
+  JsonToMongodbSchemaTool: dynamic(() => import('./json-to-mongodb-schema/JsonToMongodbSchemaTool')),
+  JsonToSqlTableTool: dynamic(() => import('./json-to-sql-table/JsonToSqlTableTool')),
 };
