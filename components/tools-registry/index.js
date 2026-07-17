@@ -3,22 +3,48 @@ import dynamic from 'next/dynamic';
 // Maps tool.engineComponent (from the data files) -> the actual Client Component.
 // Adding tool #4 later = one new line here + the component file itself.
 export const toolRegistry = {
-  ImageToBase64Tool: dynamic(() => import('./image-to-base64/ImageToBase64Tool')),
-  Base64ToImageTool: dynamic(() => import('./base64-to-image/Base64ToImageTool')),
+
+  // Image
+
+  ImageToBase64Tool: dynamic(() => import('./image/image-to-base64/ImageToBase64Tool')),
+  Base64ToImageTool: dynamic(() => import('./image/base64-to-image/Base64ToImageTool')),
+  ImageConverterTool: dynamic(() => import('./image/image-converter/ImageConverterTool.jsx')),
+
+  // HTML
   HtmlPreviewTool: dynamic(() => import('./html-preview/HtmlPreviewTool')),
-  QrCodeGeneratorTool: dynamic(() => import('./qr-code-generator/QrCodeGeneratorTool')),
-  BarcodeGeneratorTool: dynamic(() => import('./barcode-generator/BarcodeGeneratorTool')),
-  PasswordGeneratorTool: dynamic(() => import('./password-generator/PasswordGeneratorTool')),
-  EsignatureGeneratorTool: dynamic(() => import('./esignature-generator/EsignatureGeneratorTool')),
-  ColorPaletteGeneratorTool: dynamic(() => import('./color-palette-generator/ColorPaletteGeneratorTool')),
-  InvoiceGeneratorTool: dynamic(() => import('./invoice-generator/InvoiceGeneratorTool')),
-  DataVisualizationTool: dynamic(() => import('./data-visualization/DataVisualizationTool')),
-  TextToSpeechTool: dynamic(() => import('./text-to-speech/TextToSpeechTool')),
-  SpeechToTextTool: dynamic(() => import('./speech-to-text/SpeechToTextTool')),
-  JsonFormatterTool: dynamic(() => import('./json-formatter/JsonFormatterTool')),
-  JsonToTypescriptTool: dynamic(() => import('./json-to-typescript/JsonToTypescriptTool.jsx')),
-  JsonToMongodbSchemaTool: dynamic(() => import('./json-to-mongodb-schema/JsonToMongodbSchemaTool')),
-  JsonToSqlTableTool: dynamic(() => import('./json-to-sql-table/JsonToSqlTableTool')),
-  ImageConverterTool: dynamic(() => import('./image-converter/ImageConverterTool.jsx')),
-  JsonToExcelTool: dynamic(() => import('./json-to-excel/JsonToExcel'))
+
+  // Generator
+  QrCodeGeneratorTool: dynamic(() => import('./generator/qr-code-generator/QrCodeGeneratorTool')),
+  BarcodeGeneratorTool: dynamic(() => import('./generator/barcode-generator/BarcodeGeneratorTool')),
+  PasswordGeneratorTool: dynamic(() => import('./generator/password-generator/PasswordGeneratorTool')),
+  EsignatureGeneratorTool: dynamic(() => import('./generator/esignature-generator/EsignatureGeneratorTool')),
+  ColorPaletteGeneratorTool: dynamic(() => import('./generator/color-palette-generator/ColorPaletteGeneratorTool')),
+
+  // Data
+  DataVisualizationTool: dynamic(() => import('./data/data-visualization/DataVisualizationTool')),
+
+  // Audio
+  TextToSpeechTool: dynamic(() => import('./audio/text-to-speech/TextToSpeechTool')),
+  SpeechToTextTool: dynamic(() => import('./audio/speech-to-text/SpeechToTextTool')),
+
+  // Code
+  JsonFormatterTool: dynamic(() => import('./code/json-formatter/JsonFormatterTool')),
+  JsonToTypescriptTool: dynamic(() => import('./code/json-to-typescript/JsonToTypescriptTool.jsx')),
+  JsonToMongodbSchemaTool: dynamic(() => import('./code/json-to-mongodb-schema/JsonToMongodbSchemaTool')),
+  JsonToSqlTableTool: dynamic(() => import('./code/json-to-sql-table/JsonToSqlTableTool')),
+  JsonToExcelTool: dynamic(() => import('./code/json-to-excel/JsonToExcel')),
+  ConsoleColorGeneratorTool: dynamic(() => import('./code/console-color-generator/ConsoleColorGeneratorTool')),
+  JsonTreeVisualizerTool: dynamic(() => import('./code/json-tree-visualizer/JsonTreeVisualizerTool')),
+
+  // Bussiness Tools
+  InvoiceGeneratorTool: dynamic(() => import('./bussiness/invoice-generator/InvoiceGeneratorTool')),
+  SalaryCalculatorTool: dynamic(() => import('./bussiness/salary-calculator/SalaryCalculatorTool')),
+  ProfitMarginCalculatorTool: dynamic(() => import('./bussiness/profit-margin-calculator/ProfitMarginCalculatorTool')),
+  GstCalculatorTool: dynamic(() => import('./bussiness/gst-calculator/GstCalculatorTool')),
+  EmiCalculatorTool: dynamic(() => import('./bussiness/emi-calculator/EmiCalculatorTool')),
+  LoanCalculatorTool: dynamic(() => import('./bussiness/loan-calculator/LoanCalculatorTool')),
+  PercentageCalculatorTool: dynamic(() => import('./bussiness/percentage-calculator/PercentageCalculatorTool')),
+  AgeCalculatorTool: dynamic(() => import('./bussiness/age-calculator/AgeCalculatorTool')),
+  WorkingDaysCalculatorTool: dynamic(() => import('./bussiness/working-days-calculator/WorkingDaysCalculatorTool')),
+  TimeDifferenceCalculatorTool: dynamic(() => import('./bussiness/time-difference-calculator/TimeDifferenceCalculatorTool')),
 };

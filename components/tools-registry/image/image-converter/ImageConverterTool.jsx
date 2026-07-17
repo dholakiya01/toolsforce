@@ -12,7 +12,7 @@ const FORMATS = [
     { id: 'image/png', label: 'PNG', ext: 'png' },
     { id: 'image/jpeg', label: 'JPG', ext: 'jpg' },
     { id: 'image/webp', label: 'WEBP', ext: 'webp' },
-    { id: 'image/svg', label: 'svg', ext: 'svg' },
+    // { id: 'image/svg', label: 'svg', ext: 'svg' },
 ];
 
 export default function ImageConverterTool() {

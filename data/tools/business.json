@@ -13,7 +13,7 @@
             "billing tool"
         ],
         "seo": {
-            "title": "Free Invoice Generator (PDF) — For Freelancers & Businesses | ToolsForce",
+            "title": "Free Invoice Generator (PDF) — For Freelancers & Businesses | ToolsHub",
             "description": "Generate a professional invoice with your logo, itemized line items, tax and discount, then download it as a clean PDF. Free forever — most invoicing tools charge for PDF export or add a watermark.",
             "canonical": "/business/invoice-generator"
         },
@@ -53,5 +53,347 @@
             "color-palette-generator"
         ],
         "engineComponent": "InvoiceGeneratorTool"
+    },
+    {
+        "slug": "salary-calculator",
+        "category": "business",
+        "title": "Salary Calculator",
+        "shortDescription": "Break down annual CTC into basic, HRA, deductions and monthly in-hand salary.",
+        "icon": "Payments",
+        "keywords": [
+            "salary calculator",
+            "ctc to in hand salary",
+            "take home salary calculator"
+        ],
+        "seo": {
+            "title": "Free Salary Calculator — CTC to In-Hand | ToolsHub",
+            "description": "Break your annual CTC into basic, HRA, PF and professional tax to see your monthly in-hand salary. Free, instant, adjustable assumptions.",
+            "canonical": "/business/salary-calculator"
+        },
+        "howToUse": [
+            "Enter your annual CTC",
+            "Adjust basic % and PF % if needed",
+            "See your monthly and annual in-hand salary"
+        ],
+        "features": [
+            "Adjustable basic and PF percentages",
+            "Monthly and annual breakdown",
+            "No signup"
+        ],
+        "faq": [
+            {
+                "q": "Does this include income tax?",
+                "a": "No, this shows the CTC breakup only — income tax varies too much by regime and deductions to estimate reliably."
+            }
+        ],
+        "relatedTools": [
+            "gst-calculator",
+            "emi-calculator"
+        ],
+        "engineComponent": "SalaryCalculatorTool"
+    },
+    {
+        "slug": "profit-margin-calculator",
+        "category": "business",
+        "title": "Profit Margin Calculator",
+        "shortDescription": "Calculate profit, margin % and markup % from cost and selling price.",
+        "icon": "TrendingUp",
+        "keywords": [
+            "profit margin calculator",
+            "markup calculator",
+            "profit calculator"
+        ],
+        "seo": {
+            "title": "Free Profit Margin & Markup Calculator | ToolsHub",
+            "description": "Enter cost price and selling price to instantly get profit, margin percentage and markup percentage.",
+            "canonical": "/business/profit-margin-calculator"
+        },
+        "howToUse": [
+            "Enter cost price",
+            "Enter selling price",
+            "See profit, margin % and markup %"
+        ],
+        "features": [
+            "Instant margin and markup %",
+            "Works for any currency",
+            "No signup"
+        ],
+        "faq": [
+            {
+                "q": "What's the difference between margin and markup?",
+                "a": "Margin is profit as a % of selling price; markup is profit as a % of cost price."
+            }
+        ],
+        "relatedTools": [
+            "gst-calculator",
+            "salary-calculator"
+        ],
+        "engineComponent": "ProfitMarginCalculatorTool"
+    },
+    {
+        "slug": "gst-calculator",
+        "category": "business",
+        "title": "GST Calculator",
+        "shortDescription": "Add or remove GST from an amount, with CGST/SGST split.",
+        "icon": "Receipt",
+        "keywords": [
+            "gst calculator",
+            "gst calculator india",
+            "cgst sgst calculator"
+        ],
+        "seo": {
+            "title": "Free GST Calculator (Add/Remove GST) | ToolsHub",
+            "description": "Calculate GST-inclusive or GST-exclusive amounts with CGST/SGST split for any GST rate.",
+            "canonical": "/business/gst-calculator"
+        },
+        "howToUse": [
+            "Enter the amount",
+            "Pick the GST rate",
+            "Choose add GST or remove GST"
+        ],
+        "features": [
+            "Add or remove GST",
+            "CGST/SGST split shown",
+            "Custom GST rate support"
+        ],
+        "faq": [
+            {
+                "q": "What does remove GST mean?",
+                "a": "It treats your entered amount as GST-inclusive and extracts the base amount and GST portion from it."
+            }
+        ],
+        "relatedTools": [
+            "profit-margin-calculator",
+            "invoice-generator"
+        ],
+        "engineComponent": "GstCalculatorTool"
+    },
+    {
+        "slug": "emi-calculator",
+        "category": "business",
+        "title": "EMI Calculator",
+        "shortDescription": "Calculate monthly EMI, total interest and total payment for any loan.",
+        "icon": "Calculate",
+        "keywords": [
+            "emi calculator",
+            "loan emi calculator",
+            "monthly installment calculator"
+        ],
+        "seo": {
+            "title": "Free EMI Calculator | ToolsHub",
+            "description": "Calculate your monthly EMI, total interest payable and total payment for any loan amount, interest rate and tenure.",
+            "canonical": "/business/emi-calculator"
+        },
+        "howToUse": [
+            "Enter loan amount, interest rate and tenure",
+            "See your monthly EMI instantly",
+            "Check total interest and total payment"
+        ],
+        "features": [
+            "Standard reducing-balance EMI formula",
+            "Total interest and total payment shown",
+            "Works for any currency"
+        ],
+        "faq": [
+            {
+                "q": "What formula is used?",
+                "a": "The standard EMI formula: P × r × (1+r)^n / ((1+r)^n − 1), where r is the monthly interest rate."
+            }
+        ],
+        "relatedTools": [
+            "loan-calculator",
+            "salary-calculator"
+        ],
+        "engineComponent": "EmiCalculatorTool"
+    },
+    {
+        "slug": "loan-calculator",
+        "category": "business",
+        "title": "Loan Calculator",
+        "shortDescription": "Calculate loan payments including down payment and processing fees.",
+        "icon": "AccountBalance",
+        "keywords": [
+            "loan calculator",
+            "car loan calculator",
+            "home loan calculator"
+        ],
+        "seo": {
+            "title": "Free Loan Calculator (with Down Payment & Fees) | ToolsHub",
+            "description": "Calculate monthly payments, total interest and total cost of a loan, including down payment and processing fees.",
+            "canonical": "/business/loan-calculator"
+        },
+        "howToUse": [
+            "Enter loan amount, down payment, interest rate and tenure",
+            "Add a processing fee % if applicable",
+            "See monthly payment and total cost"
+        ],
+        "features": [
+            "Accounts for down payment",
+            "Includes processing fee in total cost",
+            "Monthly payment and total interest shown"
+        ],
+        "faq": [
+            {
+                "q": "How is this different from the EMI calculator?",
+                "a": "This one factors in a down payment and processing fee to show the true total cost of the loan, not just the EMI."
+            }
+        ],
+        "relatedTools": [
+            "emi-calculator",
+            "salary-calculator"
+        ],
+        "engineComponent": "LoanCalculatorTool"
+    },
+    {
+        "slug": "percentage-calculator",
+        "category": "business",
+        "title": "Percentage Calculator",
+        "shortDescription": "Calculate percentages, percentage of a number, and percentage increase or decrease.",
+        "icon": "Percent",
+        "keywords": [
+            "percentage calculator",
+            "percentage increase calculator",
+            "percentage decrease calculator"
+        ],
+        "seo": {
+            "title": "Free Percentage Calculator | ToolsHub",
+            "description": "Calculate what X% of a number is, what percentage one number is of another, or the percentage increase/decrease between two numbers.",
+            "canonical": "/business/percentage-calculator"
+        },
+        "howToUse": [
+            "Pick a calculation mode",
+            "Enter your numbers",
+            "See the result instantly"
+        ],
+        "features": [
+            "3 calculation modes",
+            "Instant results",
+            "No signup"
+        ],
+        "faq": [
+            {
+                "q": "What modes are supported?",
+                "a": "X% of Y, X is what % of Y, and percentage increase/decrease from X to Y."
+            }
+        ],
+        "relatedTools": [
+            "profit-margin-calculator",
+            "gst-calculator"
+        ],
+        "engineComponent": "PercentageCalculatorTool"
+    },
+    {
+        "slug": "age-calculator",
+        "category": "business",
+        "title": "Age Calculator",
+        "shortDescription": "Calculate exact age in years, months and days from a date of birth.",
+        "icon": "Cake",
+        "keywords": [
+            "age calculator",
+            "date of birth age calculator",
+            "how old am i"
+        ],
+        "seo": {
+            "title": "Free Age Calculator | ToolsHub",
+            "description": "Calculate exact age in years, months and days from any date of birth, plus days until your next birthday.",
+            "canonical": "/business/age-calculator"
+        },
+        "howToUse": [
+            "Enter your date of birth",
+            "See your exact age",
+            "See days remaining until your next birthday"
+        ],
+        "features": [
+            "Exact years, months and days",
+            "Next birthday countdown",
+            "No signup"
+        ],
+        "faq": [
+            {
+                "q": "Can I calculate age as of a different date?",
+                "a": "Yes — set the 'as of' date to anything other than today."
+            }
+        ],
+        "relatedTools": [
+            "working-days-calculator",
+            "time-difference-calculator"
+        ],
+        "engineComponent": "AgeCalculatorTool"
+    },
+    {
+        "slug": "working-days-calculator",
+        "category": "business",
+        "title": "Working Days Calculator",
+        "shortDescription": "Calculate the number of working days between two dates, excluding weekends and holidays.",
+        "icon": "CalendarMonth",
+        "keywords": [
+            "working days calculator",
+            "business days calculator",
+            "weekdays between dates"
+        ],
+        "seo": {
+            "title": "Free Working Days Calculator | ToolsHub",
+            "description": "Calculate the number of working days (Mon–Fri) between two dates, with optional custom holidays excluded.",
+            "canonical": "/business/working-days-calculator"
+        },
+        "howToUse": [
+            "Enter a start and end date",
+            "Optionally list holiday dates to exclude",
+            "See the total working days"
+        ],
+        "features": [
+            "Excludes weekends automatically",
+            "Optional custom holiday list",
+            "Total calendar days also shown"
+        ],
+        "faq": [
+            {
+                "q": "Can I exclude specific holidays?",
+                "a": "Yes — list them one per line in YYYY-MM-DD format and they'll be excluded from the count."
+            }
+        ],
+        "relatedTools": [
+            "age-calculator",
+            "time-difference-calculator"
+        ],
+        "engineComponent": "WorkingDaysCalculatorTool"
+    },
+    {
+        "slug": "time-difference-calculator",
+        "category": "business",
+        "title": "Time Difference Calculator",
+        "shortDescription": "Calculate the exact difference between two dates and times.",
+        "icon": "Schedule",
+        "keywords": [
+            "time difference calculator",
+            "date difference calculator",
+            "duration between two dates"
+        ],
+        "seo": {
+            "title": "Free Time Difference Calculator | ToolsHub",
+            "description": "Calculate the exact difference between two date-times in days, hours, minutes and seconds.",
+            "canonical": "/business/time-difference-calculator"
+        },
+        "howToUse": [
+            "Enter a start date and time",
+            "Enter an end date and time",
+            "See the exact difference"
+        ],
+        "features": [
+            "Breakdown in days, hours, minutes and seconds",
+            "Handles any date range",
+            "No signup"
+        ],
+        "faq": [
+            {
+                "q": "Can the end date be before the start date?",
+                "a": "Yes — the difference is always shown as a positive duration."
+            }
+        ],
+        "relatedTools": [
+            "age-calculator",
+            "working-days-calculator"
+        ],
+        "engineComponent": "TimeDifferenceCalculatorTool"
     }
 ]

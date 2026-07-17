@@ -193,5 +193,89 @@
             "json-formatter"
         ],
         "engineComponent": "JsonToExcelTool"
+    },
+    {
+        "slug": "console-color-generator",
+        "category": "code",
+        "title": "Console Color Code Generator",
+        "shortDescription": "Pick colors and styles per line and get ready-to-paste console.log statements with ANSI escape codes.",
+        "icon": "Terminal",
+        "keywords": [
+            "console log color",
+            "ansi color codes",
+            "nodejs console color generator",
+            "terminal color code generator",
+            "console.log color"
+        ],
+        "seo": {
+            "title": "Free Console Color Code Generator (Node.js / ANSI) | ToolsHub",
+            "description": "Pick foreground/background colors and text styles for each console.log line and get the exact ANSI escape code snippet, with a live terminal preview.",
+            "canonical": "/code/console-color-generator"
+        },
+        "howToUse": [
+            "Edit or add log lines",
+            "Pick a text color, background and style for each line",
+            "Copy the generated console.log code"
+        ],
+        "features": [
+            "Multiple lines with independent colors/styles",
+            "Live terminal-style preview",
+            "Bold, dim, italic, underline and strikethrough support",
+            "Copy or download the ready-to-paste code"
+        ],
+        "faq": [
+            {
+                "q": "Does this work outside Node.js?",
+                "a": "ANSI escape codes work in most terminals (Node.js, bash, Python, etc.) but not in browser devtools consoles."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "color-palette-generator"
+        ],
+        "engineComponent": "ConsoleColorGeneratorTool"
+    },
+    {
+        "slug": "json-tree-visualizer",
+        "category": "code",
+        "title": "JSON Tree Visualizer",
+        "shortDescription": "Visualize nested JSON data as an interactive, expandable tree with search and query capabilities.",
+        "icon": "AccountTree",
+        "keywords": [
+            "json tree visualizer",
+            "json tree viewer",
+            "json visualizer",
+            "json dynamic tree"
+        ],
+        "seo": {
+            "title": "Free JSON Tree Visualizer & Interactive Viewer | ToolsHub",
+            "description": "Visualize nested JSON structures as a dynamic, interactive tree. Expand, collapse, search, and navigate complex JSON data online for free.",
+            "canonical": "/code/json-tree-visualizer"
+        },
+        "howToUse": [
+            "Paste or drop your JSON data into the input field",
+            "Toggle nodes or use Expand/Collapse All buttons to navigate",
+            "Search keys/values to highlight and auto-expand matches",
+            "Click on keys to copy their JSON path to the clipboard"
+        ],
+        "features": [
+            "Interactive expandable/collapsible tree nodes",
+            "Expand to specific depths instantly",
+            "Real-time search with matching path auto-expansion",
+            "Click-to-copy JSON paths (e.g. $.users[0].address)",
+            "Type highlights and view options (show type badges, sizes, indices)",
+            "File upload/drag-and-drop support with real-time syntax checking"
+        ],
+        "faq": [
+            {
+                "q": "Is my JSON uploaded anywhere?",
+                "a": "No, all validation, filtering, and visualization happen completely client-side in your browser."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-to-typescript"
+        ],
+        "engineComponent": "JsonTreeVisualizerTool"
     }
 ]
