@@ -48,7 +48,7 @@ export default function Base64ToImageTool() {
             actions={<DownloadButton onDownload={() => downloadAsDataUrl(dataUrl, 'image.png')} label="Download PNG" />}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={dataUrl} alt="Decoded preview" className="max-h-72 rounded-md border border-line object-contain" />
+            {dataUrl && <img src={dataUrl} alt="Decoded preview" className="max-h-72 rounded-md border border-line object-contain" />}
           </ResultPanel>
           <div className="mt-4">
             <ResetButton onReset={() => setInput('')} label="Clear" />

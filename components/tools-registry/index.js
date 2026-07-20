@@ -5,7 +5,6 @@ import dynamic from 'next/dynamic';
 export const toolRegistry = {
 
   // Image
-
   ImageToBase64Tool: dynamic(() => import('./image/image-to-base64/ImageToBase64Tool')),
   Base64ToImageTool: dynamic(() => import('./image/base64-to-image/Base64ToImageTool')),
   ImageConverterTool: dynamic(() => import('./image/image-converter/ImageConverterTool')),
@@ -28,6 +27,7 @@ export const toolRegistry = {
   // Audio
   TextToSpeechTool: dynamic(() => import('./audio/text-to-speech/TextToSpeechTool')),
   SpeechToTextTool: dynamic(() => import('./audio/speech-to-text/SpeechToTextTool')),
+  VideoToAudioConverterTool: dynamic(() => import('./audio/video-to-audio-converter/VideoToAudioConverterTool')),
 
   // Code
   JsonFormatterTool: dynamic(() => import('./code/json-formatter/JsonFormatterTool')),
@@ -49,4 +49,15 @@ export const toolRegistry = {
   AgeCalculatorTool: dynamic(() => import('./bussiness/age-calculator/AgeCalculatorTool')),
   WorkingDaysCalculatorTool: dynamic(() => import('./bussiness/working-days-calculator/WorkingDaysCalculatorTool')),
   TimeDifferenceCalculatorTool: dynamic(() => import('./bussiness/time-difference-calculator/TimeDifferenceCalculatorTool')),
+
+  // PDF
+  PdfToWordTool: dynamic(() => import('./pdf/pdf-to-word/PdfToWordTool')),
+
+  // Text
+  WordCounterTool: dynamic(() => import('./text/word-counter/WordCounterTool')),
+  CaseConverterTool: dynamic(() => import('./text/case-converter/CaseConverterTool')),
+  LoremIpsumGeneratorTool: dynamic(() => import('./text/lorem-ipsum-generator/LoremIpsumGeneratorTool')),
+  TextReverserTool: dynamic(() => import('./text/text-reverser/TextReverserTool')),
+  DuplicateLineRemoverTool: dynamic(() => import('./text/duplicate-line-remover/DuplicateLineRemoverTool')),
+  FindReplaceTextTool: dynamic(() => import('./text/find-replace-text/FindReplaceTextTool')),
 };

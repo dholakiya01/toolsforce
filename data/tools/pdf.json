@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "pdf-to-word",
+    "category": "pdf",
+    "title": "PDF to Word Converter",
+    "shortDescription": "Convert a text-based PDF into an editable Word (.docx) document, entirely in your browser.",
+    "icon": "PictureAsPdf",
+    "keywords": ["pdf to word", "pdf to docx", "convert pdf to word free", "pdf to word converter online"],
+    "seo": {
+      "title": "Free PDF to Word Converter (.docx) | ToolsHub",
+      "description": "Convert a text-based PDF into an editable Word document for free, entirely in your browser. No upload, no signup, no page limits.",
+      "canonical": "/pdf/pdf-to-word"
+    },
+    "howToUse": ["Upload a PDF", "Click Convert to Word", "Download the .docx file"],
+    "features": [
+      "Runs entirely in your browser — the PDF is never uploaded to a server",
+      "No page limits, no signup, no watermark",
+      "Preserves paragraph breaks across pages",
+      "Downloads a standard .docx file editable in Word or Google Docs"
+    ],
+    "faq": [
+      { "q": "Will this preserve exact formatting, tables and images?", "a": "No — this extracts the text content and rebuilds it as simple paragraphs. Complex layouts, tables and images are not preserved." },
+      { "q": "Does it work on scanned PDFs?", "a": "No — scanned/image-only PDFs have no selectable text for the tool to extract. It works on PDFs where you can already select and copy text." },
+      { "q": "Is my PDF uploaded anywhere?", "a": "No, both reading the PDF and building the Word file happen locally in your browser." }
+    ],
+    "relatedTools": ["json-formatter"],
+    "engineComponent": "PdfToWordTool"
+  }
+]

@@ -163,13 +163,13 @@ export default function PhotoEditorTool() {
             className={`relative inline-block max-w-full rounded-md border border-line bg-white p-1 ${cropMode ? 'cursor-crosshair' : ''}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
+            {imgRef && <img
               ref={imgRef}
               src={workingUrl}
               alt="Editing preview"
               draggable={false}
               style={{ filter: buildFilterString(filters), maxWidth: '100%', maxHeight: '24rem', display: 'block' }}
-            />
+            />}
             {cropMode && cropRect && (
               <div
                 className="pointer-events-none absolute border-2 border-accent bg-accent/10"

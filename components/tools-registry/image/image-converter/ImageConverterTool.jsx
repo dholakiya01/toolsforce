@@ -129,7 +129,7 @@ export default function ImageConverterTool() {
                 <>
                     <div className="flex items-center gap-4 rounded-lg border border-line bg-surface p-4">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img src={previewUrl} alt={file.name} className="h-16 w-16 rounded-md border border-line object-cover" />
+                        {previewUrl && <img src={previewUrl} alt={file.name} className="h-16 w-16 rounded-md border border-line object-cover" />}
                         <div className="min-w-0">
                             <p className="truncate text-sm font-medium text-ink">{file.name}</p>
                             <p className="text-xs text-ink/50 font-mono">
@@ -232,7 +232,7 @@ export default function ImageConverterTool() {
                         >
                             <div className="flex flex-wrap items-center gap-4">
                                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                                <img src={outputUrl} alt="Converted preview" className="max-h-48 rounded-md border border-line bg-white object-contain" />
+                                {outputUrl && <img src={outputUrl} alt="Converted preview" className="max-h-48 rounded-md border border-line bg-white object-contain" />}
                                 <p className="text-xs text-ink/50 font-mono">
                                     {width}×{height} · {formatBytes(outputSize)}
                                 </p>

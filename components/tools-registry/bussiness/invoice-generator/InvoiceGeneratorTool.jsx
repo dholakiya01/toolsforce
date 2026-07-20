@@ -182,11 +182,11 @@ export default function InvoiceGeneratorTool() {
                 {logoDataUrl ? (
                     <div className="flex items-center gap-3">
                         {/* eslint-disable-next-line @next/next/no-img-element */}
-                        <img
+                        {logoDataUrl && <img
                             src={logoDataUrl}
                             alt="Logo preview"
                             className="h-14 w-14 rounded-md border border-line bg-white object-contain p-1"
-                        />
+                        />}
                         <button
                             type="button"
                             onClick={() => setLogoDataUrl('')}

@@ -41,7 +41,7 @@ export default function ImageToBase64Tool() {
         <>
           <div className="flex items-center gap-4 rounded-lg border border-line bg-surface p-4">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={previewUrl} alt={file.name} className="h-16 w-16 rounded-md object-cover border border-line" />
+            {previewUrl && <img src={previewUrl} alt={file.name} className="h-16 w-16 rounded-md object-cover border border-line" />}
             <div className="min-w-0">
               <p className="truncate text-sm font-medium text-ink">{file.name}</p>
               <p className="text-xs text-ink/50 font-mono">{formatBytes(file.size)} · {file.type}</p>

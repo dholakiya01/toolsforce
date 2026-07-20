@@ -93,5 +93,53 @@
             "text-to-speech"
         ],
         "engineComponent": "SpeechToTextTool"
+    },
+    {
+        "slug": "video-to-audio-converter",
+        "category": "audio",
+        "title": "Video to Audio Converter",
+        "shortDescription": "Upload your own video file and extract the audio track as MP3 or WAV — entirely in your browser.",
+        "icon": "MusicNote",
+        "keywords": [
+            "video to audio converter",
+            "video to mp3",
+            "extract audio from video",
+            "mp4 to mp3 online"
+        ],
+        "seo": {
+            "title": "Free Video to Audio (MP3/WAV) Converter | ToolsHub",
+            "description": "Upload a video file and extract its audio track as MP3 or WAV, free and entirely in your browser — no upload to a server, no signup.",
+            "canonical": "/audio/video-to-audio-converter"
+        },
+        "howToUse": [
+            "Upload your video file",
+            "Choose MP3 or WAV as the output format",
+            "Convert and download the audio"
+        ],
+        "features": [
+            "Extracts audio from MP4, MOV, WEBM and more",
+            "MP3 or WAV output",
+            "Runs entirely in your browser — no upload",
+            "No file limits or watermark"
+        ],
+        "faq": [
+            {
+                "q": "Is my video uploaded to a server?",
+                "a": "No — conversion runs entirely in your browser using a WebAssembly build of FFmpeg. Your file never leaves your device."
+            },
+            {
+                "q": "Can I use this on YouTube videos?",
+                "a": "This tool only works with video files you upload from your own device. It can't download or convert videos from YouTube or other sites, which would violate their terms of service."
+            },
+            {
+                "q": "Why does the first conversion take a while?",
+                "a": "The converter engine (~30MB) downloads once and is cached by your browser — later conversions are much faster."
+            }
+        ],
+        "relatedTools": [
+            "text-to-speech",
+            "speech-to-text"
+        ],
+        "engineComponent": "VideoToAudioConverterTool"
     }
 ]
