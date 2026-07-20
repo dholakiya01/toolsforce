@@ -139,5 +139,90 @@
       "base64-to-image"
     ],
     "engineComponent": "ImageConverterTool"
+  },
+    {
+    "slug": "image-bg-remover",
+    "category": "image",
+    "title": "Image Background Remover",
+    "shortDescription": "Remove the background from any photo automatically, using an AI model that runs entirely in your browser.",
+    "icon": "Image",
+    "keywords": [
+      "remove background",
+      "background remover",
+      "transparent background tool",
+      "bg remover free"
+    ],
+    "seo": {
+      "title": "Free AI Background Remover — No Upload, No Watermark | ToolsHub",
+      "description": "Remove the background from any photo automatically with an in-browser AI model. Free, unlimited, no watermark, and nothing is uploaded to a server.",
+      "canonical": "/image/image-bg-remover"
+    },
+    "howToUse": [
+      "Upload a photo",
+      "Click Remove background",
+      "Download the transparent PNG result"
+    ],
+    "features": [
+      "AI-powered background removal",
+      "Runs entirely on-device — no upload",
+      "No watermark, no usage limits",
+      "Downloads as a transparent PNG"
+    ],
+    "faq": [
+      {
+        "q": "Is my photo uploaded anywhere?",
+        "a": "No — the AI model runs fully in your browser via WebAssembly. Your photo never leaves your device."
+      },
+      {
+        "q": "Why is the first run slow?",
+        "a": "The AI model (a few tens of MB) downloads once and is cached by your browser — later uses are much faster."
+      }
+    ],
+    "relatedTools": [
+      "photo-editor",
+      "image-converter"
+    ],
+    "engineComponent": "ImageBgRemoverTool"
+  },
+  {
+    "slug": "photo-editor",
+    "category": "image",
+    "title": "Photo Editor",
+    "shortDescription": "Crop, rotate, flip and apply filters like brightness, contrast and sepia — all in your browser.",
+    "icon": "Image",
+    "keywords": [
+      "photo editor online free",
+      "image editor",
+      "crop rotate image online",
+      "photo filter tool"
+    ],
+    "seo": {
+      "title": "Free Online Photo Editor — Crop, Rotate, Filters | ToolsHub",
+      "description": "Crop, rotate, flip and apply filters (brightness, contrast, saturation, blur, grayscale, sepia) to any photo for free, entirely in your browser.",
+      "canonical": "/image/photo-editor"
+    },
+    "howToUse": [
+      "Upload a photo",
+      "Crop, rotate or flip as needed",
+      "Adjust filters with the sliders",
+      "Download the edited photo"
+    ],
+    "features": [
+      "Crop with a draggable selection",
+      "Rotate and flip",
+      "Brightness, contrast, saturation, blur, grayscale, sepia and invert filters",
+      "Nothing is uploaded to a server"
+    ],
+    "faq": [
+      {
+        "q": "Are my edits applied permanently as I move the sliders?",
+        "a": "Filters preview live and are only baked into the final image when you download — crop/rotate/flip are applied immediately."
+      }
+    ],
+    "relatedTools": [
+      "image-bg-remover",
+      "image-converter"
+    ],
+    "engineComponent": "PhotoEditorTool"
   }
 ]

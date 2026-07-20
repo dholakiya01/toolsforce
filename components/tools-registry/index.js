@@ -8,7 +8,9 @@ export const toolRegistry = {
 
   ImageToBase64Tool: dynamic(() => import('./image/image-to-base64/ImageToBase64Tool')),
   Base64ToImageTool: dynamic(() => import('./image/base64-to-image/Base64ToImageTool')),
-  ImageConverterTool: dynamic(() => import('./image/image-converter/ImageConverterTool.jsx')),
+  ImageConverterTool: dynamic(() => import('./image/image-converter/ImageConverterTool')),
+  ImageBgRemoverTool: dynamic(() => import('./image/image-bg-remover/Imagebgremovertool')),
+  PhotoEditorTool: dynamic(() => import('./image/photo-editor/Photoeditortool')),
 
   // HTML
   HtmlPreviewTool: dynamic(() => import('./html-preview/HtmlPreviewTool')),

@@ -235,47 +235,44 @@
         ],
         "engineComponent": "ConsoleColorGeneratorTool"
     },
-    {
-        "slug": "json-tree-visualizer",
-        "category": "code",
-        "title": "JSON Tree Visualizer",
-        "shortDescription": "Visualize nested JSON data as an interactive, expandable tree with search and query capabilities.",
-        "icon": "AccountTree",
-        "keywords": [
-            "json tree visualizer",
-            "json tree viewer",
-            "json visualizer",
-            "json dynamic tree"
-        ],
-        "seo": {
-            "title": "Free JSON Tree Visualizer & Interactive Viewer | ToolsHub",
-            "description": "Visualize nested JSON structures as a dynamic, interactive tree. Expand, collapse, search, and navigate complex JSON data online for free.",
-            "canonical": "/code/json-tree-visualizer"
-        },
-        "howToUse": [
-            "Paste or drop your JSON data into the input field",
-            "Toggle nodes or use Expand/Collapse All buttons to navigate",
-            "Search keys/values to highlight and auto-expand matches",
-            "Click on keys to copy their JSON path to the clipboard"
-        ],
-        "features": [
-            "Interactive expandable/collapsible tree nodes",
-            "Expand to specific depths instantly",
-            "Real-time search with matching path auto-expansion",
-            "Click-to-copy JSON paths (e.g. $.users[0].address)",
-            "Type highlights and view options (show type badges, sizes, indices)",
-            "File upload/drag-and-drop support with real-time syntax checking"
-        ],
-        "faq": [
-            {
-                "q": "Is my JSON uploaded anywhere?",
-                "a": "No, all validation, filtering, and visualization happen completely client-side in your browser."
-            }
-        ],
-        "relatedTools": [
-            "json-formatter",
-            "json-to-typescript"
-        ],
-        "engineComponent": "JsonTreeVisualizerTool"
-    }
+  {
+    "slug": "json-tree-visualizer",
+    "category": "code",
+    "title": "JSON Tree Visualizer",
+    "shortDescription": "Paste JSON and explore it as a collapsible, searchable interactive tree.",
+    "icon": "AccountTree",
+    "keywords": [
+      "json viewer",
+      "json tree visualizer",
+      "json explorer",
+      "interactive json viewer"
+    ],
+    "seo": {
+      "title": "Free Interactive JSON Tree Visualizer | ToolsHub",
+      "description": "Paste JSON and explore it as a collapsible tree with search, expand/collapse all, and node stats. Free, instant, runs entirely in your browser.",
+      "canonical": "/code/json-tree-visualizer"
+    },
+    "howToUse": [
+      "Paste your JSON",
+      "Click any object or array to expand/collapse it",
+      "Search to auto-expand and highlight matches"
+    ],
+    "features": [
+      "Collapsible tree for any depth of nesting",
+      "Search with auto-expand and highlighting",
+      "Expand all / collapse all",
+      "Node count and depth stats"
+    ],
+    "faq": [
+      {
+        "q": "Is my JSON uploaded anywhere?",
+        "a": "No, everything is parsed and rendered locally in your browser."
+      }
+    ],
+    "relatedTools": [
+      "json-formatter",
+      "json-to-typescript"
+    ],
+    "engineComponent": "JsonTreeVisualizerTool"
+  }
 ]
