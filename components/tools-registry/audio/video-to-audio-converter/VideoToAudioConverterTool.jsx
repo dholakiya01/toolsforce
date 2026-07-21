@@ -77,7 +77,9 @@ export default function VideoToAudioConverterTool() {
 
             setResultUrl(URL.createObjectURL(blob));
             setStage('done');
-        } catch {
+        } catch (err) {
+            console.log(err, "error.");
+
             setProcessError('Conversion failed — try a different file or format.');
             setStage('idle');
         }

@@ -1,6 +1,6 @@
 {
   "name": "ToolsForce",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -11,8 +11,8 @@
   "dependencies": {
     "@emotion/react": "^11.13.0",
     "@emotion/styled": "^11.13.0",
-    "@ffmpeg/ffmpeg": "^0.12.15",
-    "@ffmpeg/util": "^0.12.2",
+    "@ffmpeg/ffmpeg": "^0.12.10",
+    "@ffmpeg/util": "^0.12.1",
     "@imgly/background-removal": "^1.7.0",
     "@mui/icons-material": "^6.1.0",
     "@mui/material": "^6.1.0",
@@ -23,7 +23,7 @@
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
     "next": "^16.2.10",
-    "pdfjs-dist": "^6.1.200",
+    "pdfjs-dist": "^4.6.82",
     "qrcode": "^1.5.4",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",

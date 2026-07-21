@@ -14,9 +14,10 @@ export default function Header() {
           <SearchBar placeholder="Search tools…" />
         </div>
         <nav className="flex items-center gap-5 text-sm font-medium text-ink/70 shrink-0">
-          <Link href="/tools" className="hover:text-accent transition-colors">All tools</Link>
-          <Link href="/blog" className="hidden sm:inline hover:text-accent transition-colors">Blog</Link>
-          <Link href="/about" className="hidden sm:inline hover:text-accent transition-colors">About</Link>
+          <Link href="/tools" className="effect-with-hover">All tools</Link>
+          <Link href="/category" className="effect-with-hover">Category</Link>
+          {/* <Link href="/blog" className="hidden sm:inline effect-with-hover">Blog</Link> */}
+          <Link href="/about" className="hidden sm:inline effect-with-hover">About</Link>
         </nav>
       </div>
     </header>

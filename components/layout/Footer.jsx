@@ -15,7 +15,7 @@ export default function Footer() {
           <ul className="mt-3 space-y-2 text-sm">
             {categories.slice(0, 5).map((c) => (
               <li key={c.slug}>
-                <Link href={`/${c.slug}`} className="text-ink/70 hover:text-accent transition-colors">
+                <Link href={`/${c.slug}`} className="text-ink/70 effect-with-hover">
                   {c.name}
                 </Link>
               </li>
@@ -25,16 +25,16 @@ export default function Footer() {
         <div>
           <p className="font-mono text-xs uppercase tracking-wider text-ink/40">Company</p>
           <ul className="mt-3 space-y-2 text-sm">
-            <li><Link href="/about" className="text-ink/70 hover:text-accent transition-colors">About</Link></li>
-            <li><Link href="/contact" className="text-ink/70 hover:text-accent transition-colors">Contact</Link></li>
-            <li><Link href="/blog" className="text-ink/70 hover:text-accent transition-colors">Blog</Link></li>
+            <li><Link href="/about" className="text-ink/70 effect-with-hover">About</Link></li>
+            <li><Link href="/contact" className="text-ink/70 effect-with-hover">Contact</Link></li>
+            {/* <li><Link href="/blog" className="text-ink/70 effect-with-hover">Blog</Link></li> */}
           </ul>
         </div>
         <div>
           <p className="font-mono text-xs uppercase tracking-wider text-ink/40">Legal</p>
           <ul className="mt-3 space-y-2 text-sm">
-            <li><Link href="/privacy-policy" className="text-ink/70 hover:text-accent transition-colors">Privacy policy</Link></li>
-            <li><Link href="/terms" className="text-ink/70 hover:text-accent transition-colors">Terms</Link></li>
+            <li><Link href="/privacy-policy" className="text-ink/70 effect-with-hover">Privacy policy</Link></li>
+            <li><Link href="/terms" className="text-ink/70 effect-with-hover">Terms</Link></li>
           </ul>
         </div>
       </div>

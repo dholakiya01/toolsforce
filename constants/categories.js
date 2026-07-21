@@ -44,7 +44,7 @@ export const categories = [
     icon: 'Code',
   },
   // Future categories — no code changes needed elsewhere to add these:
-  { slug: 'pdf', name: 'PDF Tools', description: 'Merge, split and convert PDFs.', icon: 'PictureAsPdf' },
+  // { slug: 'pdf', name: 'PDF Tools', description: 'Merge, split and convert PDFs.', icon: 'PictureAsPdf' },
   { slug: 'text', name: 'Text Tools', description: 'Format, count and clean up text.', icon: 'TextFields' },
   // { slug: 'code', name: 'Code Tools', description: 'Format and validate code snippets.', icon: 'Terminal' },
   // { slug: 'seo', name: 'SEO Tools', description: 'Audit and improve on-page SEO.', icon: 'TrendingUp' },

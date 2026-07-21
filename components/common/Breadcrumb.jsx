@@ -17,7 +17,7 @@ export default function Breadcrumb({ items }) {
             {i === items.length - 1 ? (
               <span className="text-ink font-medium">{item.name}</span>
             ) : (
-              <Link href={item.url} className="hover:text-accent transition-colors">
+              <Link href={item.url} className="effect-with-hover">
                 {item.name}
               </Link>
             )}

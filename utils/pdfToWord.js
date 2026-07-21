@@ -1,12 +1,18 @@
+import * as pdfjsLib from 'pdfjs-dist/build/pdf.mjs';
+
+// Load the worker from the installed package itself (bundled by webpack/
+// Next.js via this URL pattern) instead of a CDN. CDNs like cdnjs don't
+// always mirror every pdfjs-dist patch version, so pinning to a CDN URL by
+// version number is fragile and was the cause of "Setting up fake worker
+// failed" errors.
+pdfjsLib.GlobalWorkerOptions.workerSrc = new URL(
+    'pdfjs-dist/build/pdf.worker.min.mjs',
+    import.meta.url
+).toString();
+
 // Extracts text from a PDF, grouped by page and heuristically reflowed into
 // paragraphs (pdf.js only gives positioned text fragments, not paragraphs).
 export async function extractPdfPages(file) {
-    const pdfjsLib = await import('pdfjs-dist/build/pdf');
-
-    // pdf.js needs a worker script. Loading it from a CDN matching the
-    // installed version avoids bundling/build-config complexity in Next.js.
-    pdfjsLib.GlobalWorkerOptions.workerSrc = `https://cdnjs.cloudflare.com/ajax/libs/pdf.js/${pdfjsLib.version}/pdf.worker.min.js`;
-
     const arrayBuffer = await file.arrayBuffer();
     const pdf = await pdfjsLib.getDocument({ data: arrayBuffer }).promise;
 

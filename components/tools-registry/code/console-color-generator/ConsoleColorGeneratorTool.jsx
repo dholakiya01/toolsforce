@@ -128,7 +128,7 @@ export default function ConsoleColorGeneratorTool() {
             <button
                 type="button"
                 onClick={addLine}
-                className="mt-3 rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors"
+                className="mt-3 rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent effect-with-hover"
             >
                 + Add line
             </button>

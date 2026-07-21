@@ -94,9 +94,8 @@ function TreeNode({ nodeKey, value, path, expandedPaths, toggleExpand, searchTer
   const entries = entriesOf(value, type);
   const openBracket = type === 'array' ? '[' : '{';
   const closeBracket = type === 'array' ? ']' : '}';
-  const countLabel = `${entries.length} ${
-    type === 'array' ? (entries.length === 1 ? 'item' : 'items') : entries.length === 1 ? 'key' : 'keys'
-  }`;
+  const countLabel = `${entries.length} ${type === 'array' ? (entries.length === 1 ? 'item' : 'items') : entries.length === 1 ? 'key' : 'keys'
+    }`;
 
   return (
     <div className="font-mono text-xs">
@@ -259,14 +258,14 @@ export default function JsonTreeVisualizerTool() {
             <button
               type="button"
               onClick={expandAll}
-              className="rounded-md border border-line px-3 py-2 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors"
+              className="rounded-md border border-line px-3 py-2 text-sm font-medium text-ink hover:border-accent effect-with-hover"
             >
               Expand all
             </button>
             <button
               type="button"
               onClick={collapseAll}
-              className="rounded-md border border-line px-3 py-2 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors"
+              className="rounded-md border border-line px-3 py-2 text-sm font-medium text-ink hover:border-accent effect-with-hover"
             >
               Collapse all
             </button>

@@ -180,12 +180,12 @@ export default function PhotoEditorTool() {
 
           {/* Transform controls */}
           <div className="mt-4 flex flex-wrap gap-2">
-            <button type="button" onClick={() => rotate(90)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">Rotate 90°</button>
-            <button type="button" onClick={() => rotate(180)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">Rotate 180°</button>
-            <button type="button" onClick={() => flip('horizontal')} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">Flip horizontal</button>
-            <button type="button" onClick={() => flip('vertical')} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">Flip vertical</button>
+            <button type="button" onClick={() => rotate(90)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent effect-with-hover">Rotate 90°</button>
+            <button type="button" onClick={() => rotate(180)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent effect-with-hover">Rotate 180°</button>
+            <button type="button" onClick={() => flip('horizontal')} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent effect-with-hover">Flip horizontal</button>
+            <button type="button" onClick={() => flip('vertical')} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent effect-with-hover">Flip vertical</button>
             {!cropMode ? (
-              <button type="button" onClick={() => setCropMode(true)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">Crop</button>
+              <button type="button" onClick={() => setCropMode(true)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent effect-with-hover">Crop</button>
             ) : (
               <>
                 <button type="button" onClick={applyCrop} className="rounded-md bg-accent px-3 py-1.5 text-sm font-medium text-white hover:bg-accent-dark transition-colors">Apply crop</button>
@@ -227,7 +227,7 @@ export default function PhotoEditorTool() {
           </div>
 
           <div className="mt-4 flex flex-wrap gap-2">
-            <button type="button" onClick={() => setFilters(DEFAULT_FILTERS)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent hover:text-accent transition-colors">Reset filters</button>
+            <button type="button" onClick={() => setFilters(DEFAULT_FILTERS)} className="rounded-md border border-line px-3 py-1.5 text-sm font-medium text-ink hover:border-accent effect-with-hover">Reset filters</button>
             <DownloadButton onDownload={handleDownload} label="Download edited photo" />
           </div>
 
