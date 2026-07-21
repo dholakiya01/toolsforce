@@ -235,44 +235,84 @@
         ],
         "engineComponent": "ConsoleColorGeneratorTool"
     },
-  {
-    "slug": "json-tree-visualizer",
-    "category": "code",
-    "title": "JSON Tree Visualizer",
-    "shortDescription": "Paste JSON and explore it as a collapsible, searchable interactive tree.",
-    "icon": "AccountTree",
-    "keywords": [
-      "json viewer",
-      "json tree visualizer",
-      "json explorer",
-      "interactive json viewer"
-    ],
-    "seo": {
-      "title": "Free Interactive JSON Tree Visualizer | ToolsHub",
-      "description": "Paste JSON and explore it as a collapsible tree with search, expand/collapse all, and node stats. Free, instant, runs entirely in your browser.",
-      "canonical": "/code/json-tree-visualizer"
+    {
+        "slug": "json-tree-visualizer",
+        "category": "code",
+        "title": "JSON Tree Visualizer",
+        "shortDescription": "Paste JSON and explore it as a collapsible, searchable interactive tree.",
+        "icon": "AccountTree",
+        "keywords": [
+            "json viewer",
+            "json tree visualizer",
+            "json explorer",
+            "interactive json viewer"
+        ],
+        "seo": {
+            "title": "Free Interactive JSON Tree Visualizer | ToolsHub",
+            "description": "Paste JSON and explore it as a collapsible tree with search, expand/collapse all, and node stats. Free, instant, runs entirely in your browser.",
+            "canonical": "/code/json-tree-visualizer"
+        },
+        "howToUse": [
+            "Paste your JSON",
+            "Click any object or array to expand/collapse it",
+            "Search to auto-expand and highlight matches"
+        ],
+        "features": [
+            "Collapsible tree for any depth of nesting",
+            "Search with auto-expand and highlighting",
+            "Expand all / collapse all",
+            "Node count and depth stats"
+        ],
+        "faq": [
+            {
+                "q": "Is my JSON uploaded anywhere?",
+                "a": "No, everything is parsed and rendered locally in your browser."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-to-typescript"
+        ],
+        "engineComponent": "JsonTreeVisualizerTool"
     },
-    "howToUse": [
-      "Paste your JSON",
-      "Click any object or array to expand/collapse it",
-      "Search to auto-expand and highlight matches"
-    ],
-    "features": [
-      "Collapsible tree for any depth of nesting",
-      "Search with auto-expand and highlighting",
-      "Expand all / collapse all",
-      "Node count and depth stats"
-    ],
-    "faq": [
-      {
-        "q": "Is my JSON uploaded anywhere?",
-        "a": "No, everything is parsed and rendered locally in your browser."
-      }
-    ],
-    "relatedTools": [
-      "json-formatter",
-      "json-to-typescript"
-    ],
-    "engineComponent": "JsonTreeVisualizerTool"
-  }
+    {
+        "slug": "text-to-json-converter",
+        "category": "code",
+        "title": "Text to JSON Converter",
+        "shortDescription": "Convert plain key-value text into JSON, with automatic detection of numbers, booleans and null.",
+        "icon": "DataObject",
+        "keywords": [
+            "text to json",
+            "key value to json",
+            "convert text to json online",
+            "list to json converter"
+        ],
+        "seo": {
+            "title": "Free Text to JSON Converter (with Type Detection) | ToolsHub",
+            "description": "Paste key-value text and convert it to JSON instantly. Automatically detects numbers, true/false and null instead of leaving everything as a string.",
+            "canonical": "/code/text-to-json-converter"
+        },
+        "howToUse": [
+            "Paste key-value lines (e.g. name: Alice)",
+            "Leave a blank line between records for multiple objects",
+            "Copy or download the generated JSON"
+        ],
+        "features": [
+            "Auto-detects numbers, booleans and null",
+            "Supports multiple records separated by blank lines",
+            "Custom separator (: , = , or anything else)",
+            "Optional comma-list to array splitting"
+        ],
+        "faq": [
+            {
+                "q": "What happens to \"true\" or \"25\" without type detection?",
+                "a": "With type detection off, every value stays a plain string, exactly as typed."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-tree-visualizer"
+        ],
+        "engineComponent": "TextToJsonConverterTool"
+    }
 ]

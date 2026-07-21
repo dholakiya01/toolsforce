@@ -163,7 +163,7 @@ export default function PhotoEditorTool() {
             className={`relative inline-block max-w-full rounded-md border border-line bg-white p-1 ${cropMode ? 'cursor-crosshair' : ''}`}
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            {imgRef && <img
+            {workingUrl && <img
               ref={imgRef}
               src={workingUrl}
               alt="Editing preview"

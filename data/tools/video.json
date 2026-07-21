@@ -1,0 +1,51 @@
+[
+    {
+        "slug": "video-watermark",
+        "category": "video",
+        "title": "Video Watermark",
+        "shortDescription": "Add a text or logo watermark to your own video files, positioned exactly where you want it.",
+        "icon": "Movie",
+        "keywords": [
+            "add watermark to video free",
+            "video watermark tool online",
+            "logo on video",
+            "text watermark video"
+        ],
+        "seo": {
+            "title": "Free Video Watermark Tool — Text or Logo, Any Position | ToolsHub",
+            "description": "Add a text or logo watermark to your own video files for free. Choose the exact position, size and opacity — entirely in your browser, no upload to a server.",
+            "canonical": "/video/video-watermark"
+        },
+        "howToUse": [
+            "Upload your video file",
+            "Choose text or logo watermark and style it",
+            "Pick a position from the 9-point grid",
+            "Apply and download the watermarked video"
+        ],
+        "features": [
+            "Text or logo (image) watermark",
+            "9-position placement grid with adjustable margin",
+            "Live preview of watermark placement before processing",
+            "Runs entirely in your browser — no upload"
+        ],
+        "faq": [
+            {
+                "q": "Is my video uploaded to a server?",
+                "a": "No — watermarking runs entirely in your browser using a WebAssembly build of FFmpeg."
+            },
+            {
+                "q": "Can I use this on YouTube videos?",
+                "a": "This tool only works with video files you upload from your own device, not videos downloaded from other sites."
+            },
+            {
+                "q": "Why does the first run take a while?",
+                "a": "The converter engine (~30MB) downloads once and is cached by your browser — later use is much faster."
+            }
+        ],
+        "relatedTools": [
+            "image-watermark",
+            "video-to-audio-converter"
+        ],
+        "engineComponent": "VideoWatermarkTool"
+    }
+]

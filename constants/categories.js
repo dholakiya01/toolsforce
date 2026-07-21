@@ -43,6 +43,12 @@ export const categories = [
     description: 'Developer tools for programmers and developers — free, no upload.',
     icon: 'Code',
   },
+  // {
+  //   slug: 'video',
+  //   name: 'Video Tools',
+  //   description: 'Watermark and edit your own video files — free, entirely in your browser.',
+  //   icon: 'Movie',
+  // },
   // Future categories — no code changes needed elsewhere to add these:
   // { slug: 'pdf', name: 'PDF Tools', description: 'Merge, split and convert PDFs.', icon: 'PictureAsPdf' },
   { slug: 'text', name: 'Text Tools', description: 'Format, count and clean up text.', icon: 'TextFields' },

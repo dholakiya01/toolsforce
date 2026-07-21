@@ -10,6 +10,10 @@ export const toolRegistry = {
   ImageConverterTool: dynamic(() => import('./image/image-converter/ImageConverterTool')),
   ImageBgRemoverTool: dynamic(() => import('./image/image-bg-remover/Imagebgremovertool')),
   PhotoEditorTool: dynamic(() => import('./image/photo-editor/Photoeditortool')),
+  ImageWatermarkTool: dynamic(() => import('./image/image-watermark/Imagewatermarktool')),
+
+  // Video
+  VideoWatermarkTool: dynamic(() => import('./video/video-watermark/Videowatermarktool')),
 
   // HTML
   HtmlPreviewTool: dynamic(() => import('./html-preview/HtmlPreviewTool')),
@@ -37,6 +41,7 @@ export const toolRegistry = {
   JsonToExcelTool: dynamic(() => import('./code/json-to-excel/JsonToExcel')),
   ConsoleColorGeneratorTool: dynamic(() => import('./code/console-color-generator/ConsoleColorGeneratorTool')),
   JsonTreeVisualizerTool: dynamic(() => import('./code/json-tree-visualizer/JsonTreeVisualizerTool')),
+  TextToJsonConverterTool: dynamic(() => import('./code/text-to-json-converter/Texttojsonconvertertool')),
 
   // Bussiness Tools
   InvoiceGeneratorTool: dynamic(() => import('./bussiness/invoice-generator/InvoiceGeneratorTool')),

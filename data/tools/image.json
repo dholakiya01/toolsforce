@@ -140,7 +140,7 @@
     ],
     "engineComponent": "ImageConverterTool"
   },
-    {
+  {
     "slug": "image-bg-remover",
     "category": "image",
     "title": "Image Background Remover",
@@ -224,5 +224,46 @@
       "image-converter"
     ],
     "engineComponent": "PhotoEditorTool"
+  },
+  {
+    "slug": "image-watermark",
+    "category": "image",
+    "title": "Image Watermark",
+    "shortDescription": "Add a text or logo watermark to any photo, positioned exactly where you want it.",
+    "icon": "Image",
+    "keywords": [
+      "watermark image online free",
+      "add watermark to photo",
+      "logo watermark tool",
+      "text watermark image"
+    ],
+    "seo": {
+      "title": "Free Image Watermark Tool — Text or Logo, Any Position | ToolsHub",
+      "description": "Add a text or logo watermark to any photo for free. Choose the exact position, size and opacity — entirely in your browser, no watermark on the tool itself.",
+      "canonical": "/image/image-watermark"
+    },
+    "howToUse": [
+      "Upload a photo",
+      "Choose text or logo watermark and style it",
+      "Pick a position from the 9-point grid",
+      "Download the watermarked image"
+    ],
+    "features": [
+      "Text or logo (image) watermark",
+      "9-position placement grid with adjustable margin",
+      "Adjustable opacity, size and color",
+      "Runs entirely in your browser"
+    ],
+    "faq": [
+      {
+        "q": "Is my photo uploaded anywhere?",
+        "a": "No — the watermark is drawn onto a canvas locally in your browser."
+      }
+    ],
+    "relatedTools": [
+      "photo-editor",
+      "video-watermark"
+    ],
+    "engineComponent": "ImageWatermarkTool"
   }
 ]
