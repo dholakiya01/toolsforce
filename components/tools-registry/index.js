@@ -27,6 +27,7 @@ export const toolRegistry = {
 
   // Data
   DataVisualizationTool: dynamic(() => import('./data/data-visualization/DataVisualizationTool')),
+  // DiagramCreatorTool: dynamic(() => import('./data/diagram-creator/DiagramCreatorTool')),
 
   // Audio
   TextToSpeechTool: dynamic(() => import('./audio/text-to-speech/TextToSpeechTool')),
