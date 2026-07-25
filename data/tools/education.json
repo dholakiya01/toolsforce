@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "dsa-visualizer",
+    "category": "education",
+    "title": "DSA Visualizer — Arrays, Stacks, Queues & Complexity",
+    "shortDescription": "Watch sorting, searching, array operations, stack/queue operations run step by step, plus a full time-complexity reference.",
+    "icon": "School",
+    "keywords": [
+      "dsa visualizer",
+      "sorting algorithm visualizer",
+      "stack and queue visualizer",
+      "time complexity cheat sheet",
+      "learn data structures online"
+    ],
+    "seo": {
+      "title": "Free DSA Visualizer — Sorting, Stacks, Queues & Big-O | ToolsHub",
+      "description": "Step through Bubble, Selection, Insertion, Quick and Merge Sort, Linear and Binary Search, array insert/delete, live Stack (push/pop/peek) and Queue (enqueue/dequeue/peek), plus a full time-complexity reference table. Free, no signup.",
+      "canonical": "/education/dsa-visualizer"
+    },
+    "howToUse": [
+      "Pick a mode — Sorting, Searching, Array Operations, Stack, Queue, or Time Complexity",
+      "For algorithms: enter your own array (or randomize) and click Run, then step through",
+      "For Stack/Queue: push/pop or enqueue/dequeue live and watch the structure update"
+    ],
+    "features": [
+      "5 sorting algorithms: Bubble, Selection, Insertion, Quick, Merge",
+      "Linear and Binary Search with step-by-step comparisons",
+      "Array insert/delete with element-shifting animation",
+      "Live Stack (push/pop/peek) and Queue (enqueue/dequeue/peek) visualizations",
+      "Full time-complexity reference table (best/average/worst/space) for every operation",
+      "Play/Pause with adjustable speed, or step manually"
+    ],
+    "faq": [
+      {
+        "q": "Is this useful for interview prep?",
+        "a": "Yes — seeing exactly which elements are compared and swapped at each step, plus the time complexity of each operation, is a common way to build intuition before whiteboard interviews."
+      },
+      {
+        "q": "Will more data structures be added?",
+        "a": "Arrays, stacks and queues are covered now — linked lists and trees are natural next additions."
+      }
+    ],
+    "relatedTools": ["json-tree-visualizer", "diagram-creator"],
+    "engineComponent": "DsaVisualizerTool"
+  },
+  {
+    "slug": "recursion-visualizer",
+    "category": "education",
+    "title": "Recursion Visualizer",
+    "shortDescription": "Watch the call stack grow and unwind step by step for Factorial, Fibonacci, Sum of Digits, Power and GCD.",
+    "icon": "School",
+    "keywords": [
+      "recursion visualizer",
+      "call stack visualizer",
+      "recursion tree",
+      "learn recursion online",
+      "recursive function visualization"
+    ],
+    "seo": {
+      "title": "Free Recursion & Call Stack Visualizer | ToolsHub",
+      "description": "See exactly how recursive calls stack up and return values for Factorial, Fibonacci, Sum of Digits, Power and GCD — step by step, with play/pause and speed control.",
+      "canonical": "/education/aa"
+    },
+    "howToUse": [
+      "Pick a recursive function and enter its input(s)",
+      "Click Run to generate the full call sequence",
+      "Step through with Next/Prev or Play to watch the stack grow and unwind"
+    ],
+    "features": [
+      "5 classic recursive functions: Factorial, Fibonacci, Sum of Digits, Power, GCD",
+      "Visual call stack that grows on each call and unwinds on each return",
+      "Time and space complexity shown for each function",
+      "Play/Pause with adjustable speed, or step manually"
+    ],
+    "faq": [
+      {
+        "q": "Why is Fibonacci limited to a small n?",
+        "a": "Naive recursive Fibonacci makes an exponential number of calls — keeping n small keeps the stack visualization readable instead of generating thousands of steps."
+      },
+      {
+        "q": "How is this different from the DSA Visualizer?",
+        "a": "This tool focuses specifically on how recursive calls stack up and return, rather than sorting/searching arrays or stack/queue operations."
+      }
+    ],
+    "relatedTools": ["dsa-visualizer", "diagram-creator"],
+    "engineComponent": "Recursionvisualizertool"
+  }
+]

@@ -66,4 +66,9 @@ export const toolRegistry = {
   TextReverserTool: dynamic(() => import('./text/text-reverser/TextReverserTool')),
   DuplicateLineRemoverTool: dynamic(() => import('./text/duplicate-line-remover/DuplicateLineRemoverTool')),
   FindReplaceTextTool: dynamic(() => import('./text/find-replace-text/FindReplaceTextTool')),
+
+  // Education
+  DsaVisualizerTool: dynamic(() => import('./education/dsa-visualizer/DsaVisualizerTool')),
+  // Re: dynamic(() => import('./education/dsa-visualizer')),
+  Recursionvisualizertool: dynamic(() => import('./education/aa/Recursionvisualizertool')),
 };

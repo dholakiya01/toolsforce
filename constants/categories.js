@@ -43,6 +43,12 @@ export const categories = [
     description: 'Developer tools for programmers and developers — free, no upload.',
     icon: 'Code',
   },
+  {
+    slug: 'education',
+    name: 'Education Tools',
+    description: 'Learn data structures, algorithms and other CS fundamentals visually — free.',
+    icon: 'School',
+  },
   // {
   //   slug: 'video',
   //   name: 'Video Tools',
