@@ -71,4 +71,6 @@ export const toolRegistry = {
   DsaVisualizerTool: dynamic(() => import('./education/dsa-visualizer/DsaVisualizerTool')),
   // Re: dynamic(() => import('./education/dsa-visualizer')),
   Recursionvisualizertool: dynamic(() => import('./education/aa/Recursionvisualizertool')),
+  LinkedListVisualizerTool: dynamic(() => import('./education/linked-list-visualizer/LinkedListVisualizerTool')),
+  TreeVisualizerTool: dynamic(() => import('./education/tree-visualizer/TreeVisualizerTool')),
 };

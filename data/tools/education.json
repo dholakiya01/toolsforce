@@ -5,13 +5,7 @@
     "title": "DSA Visualizer — Arrays, Stacks, Queues & Complexity",
     "shortDescription": "Watch sorting, searching, array operations, stack/queue operations run step by step, plus a full time-complexity reference.",
     "icon": "School",
-    "keywords": [
-      "dsa visualizer",
-      "sorting algorithm visualizer",
-      "stack and queue visualizer",
-      "time complexity cheat sheet",
-      "learn data structures online"
-    ],
+    "keywords": ["dsa visualizer", "sorting algorithm visualizer", "stack and queue visualizer", "time complexity cheat sheet", "learn data structures online"],
     "seo": {
       "title": "Free DSA Visualizer — Sorting, Stacks, Queues & Big-O | ToolsHub",
       "description": "Step through Bubble, Selection, Insertion, Quick and Merge Sort, Linear and Binary Search, array insert/delete, live Stack (push/pop/peek) and Queue (enqueue/dequeue/peek), plus a full time-complexity reference table. Free, no signup.",
@@ -31,16 +25,10 @@
       "Play/Pause with adjustable speed, or step manually"
     ],
     "faq": [
-      {
-        "q": "Is this useful for interview prep?",
-        "a": "Yes — seeing exactly which elements are compared and swapped at each step, plus the time complexity of each operation, is a common way to build intuition before whiteboard interviews."
-      },
-      {
-        "q": "Will more data structures be added?",
-        "a": "Arrays, stacks and queues are covered now — linked lists and trees are natural next additions."
-      }
+      { "q": "Is this useful for interview prep?", "a": "Yes — seeing exactly which elements are compared and swapped at each step, plus the time complexity of each operation, is a common way to build intuition before whiteboard interviews." },
+      { "q": "Will more data structures be added?", "a": "Arrays, stacks and queues are covered here — linked lists and trees have their own dedicated visualizers." }
     ],
-    "relatedTools": ["json-tree-visualizer", "diagram-creator"],
+    "relatedTools": ["linked-list-visualizer", "tree-visualizer"],
     "engineComponent": "DsaVisualizerTool"
   },
   {
@@ -49,17 +37,11 @@
     "title": "Recursion Visualizer",
     "shortDescription": "Watch the call stack grow and unwind step by step for Factorial, Fibonacci, Sum of Digits, Power and GCD.",
     "icon": "School",
-    "keywords": [
-      "recursion visualizer",
-      "call stack visualizer",
-      "recursion tree",
-      "learn recursion online",
-      "recursive function visualization"
-    ],
+    "keywords": ["recursion visualizer", "call stack visualizer", "recursion tree", "learn recursion online", "recursive function visualization"],
     "seo": {
       "title": "Free Recursion & Call Stack Visualizer | ToolsHub",
       "description": "See exactly how recursive calls stack up and return values for Factorial, Fibonacci, Sum of Digits, Power and GCD — step by step, with play/pause and speed control.",
-      "canonical": "/education/aa"
+      "canonical": "/education/recursion-visualizer"
     },
     "howToUse": [
       "Pick a recursive function and enter its input(s)",
@@ -73,16 +55,69 @@
       "Play/Pause with adjustable speed, or step manually"
     ],
     "faq": [
-      {
-        "q": "Why is Fibonacci limited to a small n?",
-        "a": "Naive recursive Fibonacci makes an exponential number of calls — keeping n small keeps the stack visualization readable instead of generating thousands of steps."
-      },
-      {
-        "q": "How is this different from the DSA Visualizer?",
-        "a": "This tool focuses specifically on how recursive calls stack up and return, rather than sorting/searching arrays or stack/queue operations."
-      }
+      { "q": "Why is Fibonacci limited to a small n?", "a": "Naive recursive Fibonacci makes an exponential number of calls — keeping n small keeps the stack visualization readable instead of generating thousands of steps." },
+      { "q": "How is this different from the DSA Visualizer?", "a": "This tool focuses specifically on how recursive calls stack up and return, rather than sorting/searching arrays or stack/queue operations." }
     ],
-    "relatedTools": ["dsa-visualizer", "diagram-creator"],
+    "relatedTools": ["dsa-visualizer", "tree-visualizer"],
     "engineComponent": "Recursionvisualizertool"
+  },
+  {
+    "slug": "linked-list-visualizer",
+    "category": "education",
+    "title": "Linked List Visualizer",
+    "shortDescription": "Insert, delete, search and reverse a singly linked list, watching each node and pointer update step by step.",
+    "icon": "School",
+    "keywords": ["linked list visualizer", "linked list animation", "learn linked list online", "singly linked list tool"],
+    "seo": {
+      "title": "Free Linked List Visualizer | ToolsHub",
+      "description": "Insert at head/tail/index, delete, search and reverse a singly linked list — watching traversal and pointer relinking step by step. Free, no signup.",
+      "canonical": "/education/linked-list-visualizer"
+    },
+    "howToUse": [
+      "Pick an operation (insert, delete, search or reverse)",
+      "Enter a value and/or index if needed, then click Run",
+      "Step through with Next/Prev or Play to see the traversal and relinking"
+    ],
+    "features": [
+      "Insert at head, tail or a specific index",
+      "Delete at head, tail or a specific index",
+      "Search with node-by-node traversal highlighting",
+      "Reverse with step-by-step pointer-flip animation"
+    ],
+    "faq": [
+      { "q": "Does this cover doubly linked lists?", "a": "Not yet — this starts with the singly linked list, which is what most courses teach first." }
+    ],
+    "relatedTools": ["dsa-visualizer", "tree-visualizer"],
+    "engineComponent": "LinkedListVisualizerTool"
+  },
+  {
+    "slug": "tree-visualizer",
+    "category": "education",
+    "title": "Binary Search Tree Visualizer",
+    "shortDescription": "Insert, search and traverse a binary search tree, watching comparisons and the tree shape update step by step.",
+    "icon": "School",
+    "keywords": ["binary search tree visualizer", "bst visualizer", "tree traversal visualizer", "learn trees online", "inorder preorder postorder visualizer"],
+    "seo": {
+      "title": "Free Binary Search Tree (BST) Visualizer | ToolsHub",
+      "description": "Insert and search values, and run inorder/preorder/postorder/level-order traversals on a binary search tree — with a clean auto-layout and step-by-step playback. Free, no signup.",
+      "canonical": "/education/tree-visualizer"
+    },
+    "howToUse": [
+      "Insert values one at a time, or generate a random tree",
+      "Run Search or any of the 4 traversals",
+      "Step through with Next/Prev or Play to follow the comparisons"
+    ],
+    "features": [
+      "Insert with step-by-step comparison-and-placement animation",
+      "Search with traversal highlighting",
+      "Inorder, Preorder, Postorder and Level-order traversals",
+      "Automatic, non-overlapping tree layout for any shape"
+    ],
+    "faq": [
+      { "q": "Does it rebalance the tree?", "a": "No — this is a plain (unbalanced) binary search tree, matching how it's usually taught before self-balancing trees like AVL or Red-Black." },
+      { "q": "Can I delete a node?", "a": "Not yet — insert, search and the 4 traversals are covered first; deletion may be added later." }
+    ],
+    "relatedTools": ["linked-list-visualizer", "dsa-visualizer"],
+    "engineComponent": "TreeVisualizerTool"
   }
 ]
