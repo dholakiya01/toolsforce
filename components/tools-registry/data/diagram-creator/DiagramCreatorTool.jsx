@@ -112,9 +112,9 @@ export default function DiagramCreatorTool() {
     };
 
     const handleCanvasClick = () => {
-        setSelectedNodeId(null);
-        setSelectedEdgeId(null);
-        setPendingFromId(null);
+        setSelectedNodeId(selectedNodeId);
+        setSelectedEdgeId(selectedEdgeId);
+        setPendingFromId(pendingFromId);
     };
 
     // Delete key removes the current selection (unless typing in a field).

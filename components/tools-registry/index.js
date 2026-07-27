@@ -24,10 +24,11 @@ export const toolRegistry = {
   PasswordGeneratorTool: dynamic(() => import('./generator/password-generator/PasswordGeneratorTool')),
   EsignatureGeneratorTool: dynamic(() => import('./generator/esignature-generator/EsignatureGeneratorTool')),
   ColorPaletteGeneratorTool: dynamic(() => import('./generator/color-palette-generator/ColorPaletteGeneratorTool')),
+  QrCodeReaderTool: dynamic(() => import('./generator/qr-code-reader/QrCodeReaderTool')),
 
   // Data
   DataVisualizationTool: dynamic(() => import('./data/data-visualization/DataVisualizationTool')),
-  // DiagramCreatorTool: dynamic(() => import('./data/diagram-creator/DiagramCreatorTool')),
+  DiagramCreatorTool: dynamic(() => import('./data/diagram-creator/DiagramCreatorTool')),
 
   // Audio
   TextToSpeechTool: dynamic(() => import('./audio/text-to-speech/TextToSpeechTool')),
@@ -55,6 +56,7 @@ export const toolRegistry = {
   AgeCalculatorTool: dynamic(() => import('./bussiness/age-calculator/AgeCalculatorTool')),
   WorkingDaysCalculatorTool: dynamic(() => import('./bussiness/working-days-calculator/WorkingDaysCalculatorTool')),
   TimeDifferenceCalculatorTool: dynamic(() => import('./bussiness/time-difference-calculator/TimeDifferenceCalculatorTool')),
+  FloorPlanEditorTool: dynamic(() => import('./bussiness/floor-plan-editor/Floorplaneditortool')),
 
   // PDF
   PdfToWordTool: dynamic(() => import('./pdf/pdf-to-word/PdfToWordTool')),

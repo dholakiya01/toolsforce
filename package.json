@@ -1,6 +1,6 @@
 {
   "name": "ToolsForce",
-  "version": "1.5.1",
+  "version": "1.6.2",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -22,6 +22,7 @@
     "jsbarcode": "^3.12.3",
     "jspdf": "^4.2.1",
     "jspdf-autotable": "^5.0.8",
+    "jsqr": "^1.4.0",
     "next": "^16.2.10",
     "pdfjs-dist": "^4.6.82",
     "qrcode": "^1.5.4",

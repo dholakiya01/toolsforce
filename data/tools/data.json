@@ -13,7 +13,7 @@
             "excel chart maker"
         ],
         "seo": {
-            "title": "Free Excel to Chart Generator — Visualize Spreadsheet Data | ToolsForce",
+            "title": "Free Excel to Chart Generator — Visualize Spreadsheet Data | ToolsHub",
             "description": "Upload an Excel or CSV file and instantly generate bar, line, area or pie charts from your data. No Excel license, no macros, no software install — everything runs in your browser.",
             "canonical": "/data/excel-chart-generator"
         },
@@ -54,5 +54,55 @@
             "qr-code-generator"
         ],
         "engineComponent": "DataVisualizationTool"
+    },
+    {
+        "slug": "diagram-creator",
+        "category": "data",
+        "title": "Diagram & Flowchart Creator",
+        "shortDescription": "Build flowcharts, org charts and system diagrams with draggable nodes, shapes, icons and images — saved locally, no account.",
+        "icon": "AccountTree",
+        "keywords": [
+            "flowchart maker free",
+            "diagram creator online",
+            "free diagram tool",
+            "org chart maker",
+            "system diagram tool"
+        ],
+        "seo": {
+            "title": "Free Diagram & Flowchart Creator — No Account Needed | ToolsHub",
+            "description": "Create flowcharts, org charts and system diagrams with draggable shapes, icons and image badges. Saved locally in your browser (IndexedDB) — no signup, no cloud account required.",
+            "canonical": "/data/diagram-creator"
+        },
+        "howToUse": [
+            "Click \"Add node\" to place a shape",
+            "Drag nodes to reposition, click to edit label/shape/color/icon",
+            "Use \"Connect nodes\" to draw arrows between two nodes",
+            "Save to keep it locally, or export as PNG/JSON"
+        ],
+        "features": [
+            "4 node shapes plus emoji icons and image badges",
+            "Draggable nodes with click-to-connect edges",
+            "Multiple diagrams saved locally via IndexedDB — no account needed",
+            "Export as PNG or JSON, and import JSON back in"
+        ],
+        "faq": [
+            {
+                "q": "Where is my diagram stored?",
+                "a": "Locally in your browser's IndexedDB — nothing is uploaded, and it stays saved even after closing the tab."
+            },
+            {
+                "q": "Can I have more than one saved diagram?",
+                "a": "Yes — use \"New\" to start another and switch between saved diagrams from the dropdown."
+            },
+            {
+                "q": "Can I back up or share a diagram?",
+                "a": "Yes — use Export JSON to download it, and Import JSON on any device to load it back in."
+            }
+        ],
+        "relatedTools": [
+            "json-tree-visualizer",
+            "excel-chart-generator"
+        ],
+        "engineComponent": "DiagramCreatorTool"
     }
 ]

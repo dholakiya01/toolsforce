@@ -395,5 +395,56 @@
             "working-days-calculator"
         ],
         "engineComponent": "TimeDifferenceCalculatorTool"
+    },
+    {
+        "slug": "floor-plan-editor",
+        "category": "business",
+        "title": "Floor Plan & Seating Editor",
+        "shortDescription": "Design an office, conference or hospital floor plan, assign occupants to seats or rooms, and instantly find who's where.",
+        "icon": "MeetingRoom",
+        "keywords": [
+            "floor plan editor free",
+            "office seating chart maker",
+            "hospital bed map tool",
+            "conference seating chart",
+            "seat finder tool"
+        ],
+        "seo": {
+            "title": "Free Floor Plan & Seating Chart Editor | ToolsHub",
+            "description": "Drag-and-drop seats and rooms onto a floor plan, assign occupants and departments, then search to instantly find who sits where — for offices, conferences and hospitals. Free, no signup.",
+            "canonical": "/business/floor-plan-editor"
+        },
+        "howToUse": [
+            "Add seats or rooms and drag them to match your real layout",
+            "Click a seat to assign an occupant, department, status and notes",
+            "Use the search box to instantly find anyone by name, department or seat code",
+            "Save locally, export as PNG, or generate a share code for others"
+        ],
+        "features": [
+            "Seats and rooms with auto-generated, editable codes (e.g. S1, R1)",
+            "Status color-coding: Vacant, Occupied, Reserved",
+            "Instant search by occupant name, department or seat code",
+            "Saved locally via IndexedDB — no account needed",
+            "Shareable text code to hand the exact layout to someone else, plus PNG export"
+        ],
+        "faq": [
+            {
+                "q": "Is this only for offices?",
+                "a": "No — the same seat/room model works for conference seating charts and hospital ward/bed maps; just relabel departments as needed."
+            },
+            {
+                "q": "How does sharing work without an account?",
+                "a": "Generating a share code encodes the whole floor plan as text. Anyone can paste that code into their own copy of the tool to load an identical layout — no server or login involved."
+            },
+            {
+                "q": "Is my data uploaded anywhere?",
+                "a": "No — everything is stored locally in your browser's IndexedDB unless you explicitly share a code."
+            }
+        ],
+        "relatedTools": [
+            "diagram-creator",
+            "invoice-generator"
+        ],
+        "engineComponent": "FloorPlanEditorTool"
     }
 ]
