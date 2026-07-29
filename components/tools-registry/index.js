@@ -25,6 +25,7 @@ export const toolRegistry = {
   EsignatureGeneratorTool: dynamic(() => import('./generator/esignature-generator/EsignatureGeneratorTool')),
   ColorPaletteGeneratorTool: dynamic(() => import('./generator/color-palette-generator/ColorPaletteGeneratorTool')),
   QrCodeReaderTool: dynamic(() => import('./generator/qr-code-reader/QrCodeReaderTool')),
+  BarcodeReaderTool: dynamic(() => import('./generator/barcode-reader/BarcodeReaderTool')),
 
   // Data
   DataVisualizationTool: dynamic(() => import('./data/data-visualization/DataVisualizationTool')),

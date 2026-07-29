@@ -268,5 +268,54 @@
             "barcode-generator"
         ],
         "engineComponent": "QrCodeReaderTool"
+    },
+    {
+        "slug": "barcode-reader",
+        "category": "generator",
+        "title": "Barcode Reader / Scanner",
+        "shortDescription": "Scan CODE128, EAN, UPC and other barcodes with your camera, or upload an image containing one.",
+        "icon": "QrCodeScanner",
+        "keywords": [
+            "barcode reader online",
+            "barcode scanner free",
+            "scan barcode camera",
+            "read barcode from image",
+            "upc ean scanner"
+        ],
+        "seo": {
+            "title": "Free Barcode Reader — Scan with Camera or Upload | ToolsHub",
+            "description": "Scan CODE128, EAN-13/8, UPC, CODE39 and other barcodes with your device camera, or upload a photo containing one, and read the decoded value instantly. Free, private — nothing is uploaded to a server.",
+            "canonical": "/generator/barcode-reader"
+        },
+        "howToUse": [
+            "Choose Camera or Upload Image",
+            "Point your camera at a barcode, or upload a photo containing one",
+            "The decoded value and format appear instantly — copy it with one click"
+        ],
+        "features": [
+            "Live camera scanning with an on-screen viewfinder",
+            "Upload an image instead if a camera isn't available",
+            "Supports CODE128, EAN-13/8, UPC, CODE39 and more",
+            "Runs entirely in your browser — no upload, no signup"
+        ],
+        "faq": [
+            {
+                "q": "Is my camera feed sent anywhere?",
+                "a": "No — frames are analyzed locally in your browser and never leave your device."
+            },
+            {
+                "q": "Which barcode formats are supported?",
+                "a": "CODE128, EAN-13, EAN-8, UPC-A/E, CODE39 and several other common 1D formats."
+            },
+            {
+                "q": "Why isn't my camera starting?",
+                "a": "Make sure you've allowed camera access when prompted. If it's still not working, use Upload Image instead."
+            }
+        ],
+        "relatedTools": [
+            "barcode-generator",
+            "qr-code-reader"
+        ],
+        "engineComponent": "BarcodeReaderTool"
     }
 ]

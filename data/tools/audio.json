@@ -39,6 +39,10 @@
             {
                 "q": "Can I download the audio as an MP3?",
                 "a": "Not yet — browsers only expose synthesized speech as live playback, not as an exportable audio file."
+            },
+            {
+                "q": "Why some time Play and pause repeat continuously?",
+                "a": "Because Text are comes in chunks for better performance and browser compatibility."
             }
         ],
         "relatedTools": [
