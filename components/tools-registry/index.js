@@ -45,6 +45,8 @@ export const toolRegistry = {
   ConsoleColorGeneratorTool: dynamic(() => import('./code/console-color-generator/ConsoleColorGeneratorTool')),
   JsonTreeVisualizerTool: dynamic(() => import('./code/json-tree-visualizer/JsonTreeVisualizerTool')),
   TextToJsonConverterTool: dynamic(() => import('./code/text-to-json-converter/Texttojsonconvertertool')),
+  SqlVisualizerTool: dynamic(() => import('./code/sql-visualizer/SqlVisualizerTool')),
+  CodeScreenshotBeautifierTool: dynamic(() => import('./code-screenshot-beautifier/CodeScreenshotBeautifierTool')),
 
   // Bussiness Tools
   InvoiceGeneratorTool: dynamic(() => import('./bussiness/invoice-generator/InvoiceGeneratorTool')),

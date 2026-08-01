@@ -26,7 +26,64 @@
       { "q": "Is my HTML sent anywhere?", "a": "No. Everything renders locally in your browser inside a sandboxed iframe." },
       { "q": "Will JavaScript inside my HTML run?", "a": "Yes, inside the sandboxed preview frame only — it cannot access the parent page." }
     ],
-    "relatedTools": ["image-to-base64", "base64-to-image"],
+    "relatedTools": ["image-to-base64", "base64-to-image", "code-screenshot-beautifier"],
     "engineComponent": "HtmlPreviewTool"
+  },
+  {
+    "slug": "code-screenshot-beautifier",
+    "category": "html",
+    "title": "Code Screenshot Beautifier",
+    "shortDescription": "Turn code and HTML snippets into beautiful, customizable presentation-ready screenshots with custom backgrounds, window styles, and syntax highlighting themes.",
+    "icon": "Code",
+    "keywords": [
+      "code screenshot",
+      "code to image",
+      "carbon clone",
+      "beautiful code snippet",
+      "code snapshot",
+      "html screenshot beautifier",
+      "syntax highlighter image"
+    ],
+    "seo": {
+      "title": "Free Code & HTML Screenshot Beautifier | ToolsForce",
+      "description": "Create beautiful presentation code screenshots in seconds. Customize background gradients, window styles, themes, line numbers, padding, and download high-resolution PNG images.",
+      "canonical": "/html/code-screenshot-beautifier"
+    },
+    "howToUse": [
+      "Paste your code, HTML, CSS, JavaScript, or text snippet into the code input area",
+      "Choose a programming language for syntax highlighting or let auto-highlighting format it",
+      "Customize the visual frame: select window style (macOS / Windows / Minimal), background gradient, color theme, font size, padding, and drop shadow",
+      "Click 'Export PNG' to save high-resolution presentation code cards or 'Copy Image' to copy to clipboard"
+    ],
+    "features": [
+      "Multiple window styles (macOS Traffic Lights Dark/Light, Windows 11, Modern Minimal, Borderless)",
+      "High-resolution PNG export with crisp Retina/4K rendering",
+      "Rich vibrant background gradients, glassmorphism mesh, solid colors, and transparent mode",
+      "10+ dark and light syntax highlighting themes (VS Code Dark, One Dark, Night Owl, Dracula, Cyberpunk, Nord, Clean Light)",
+      "Supports HTML, JavaScript, JSX/TypeScript, CSS, Python, JSON, SQL, PHP, Rust, Go, C++, Markdown, and Plain Text",
+      "Customizable window title bar, line numbers, padding, font size, and shadow blur",
+      "Direct Copy to Clipboard and raw code export",
+      "100% Client-side processing — your code is completely private"
+    ],
+    "faq": [
+      {
+        "q": "Is my code saved or uploaded to any server?",
+        "a": "No, all rendering and screenshot generation happens 100% locally inside your web browser."
+      },
+      {
+        "q": "Can I use the exported screenshots in presentations or social media?",
+        "a": "Yes! The exported images are crisp high-resolution PNGs, perfect for Twitter/X, LinkedIn, blog posts, documentation, and slides."
+      },
+      {
+        "q": "Does it support custom window titles and line numbers?",
+        "a": "Yes! You can edit the filename (e.g. index.html or App.jsx) shown in the window title bar and toggle line numbers on/off."
+      }
+    ],
+    "relatedTools": [
+      "html-preview",
+      "json-formatter",
+      "json-to-typescript"
+    ],
+    "engineComponent": "CodeScreenshotBeautifierTool"
   }
 ]

@@ -314,5 +314,115 @@
             "json-tree-visualizer"
         ],
         "engineComponent": "TextToJsonConverterTool"
+    },
+    {
+        "slug": "sql-visualizer",
+        "category": "code",
+        "title": "SQL Visualizer",
+        "shortDescription": "Paste any SQL query, get it formatted, highlighted, and broken down into its logical clauses.",
+        "icon": "TableView",
+        "keywords": [
+            "sql formatter",
+            "sql beautifier",
+            "sql visualizer",
+            "format sql online",
+            "sql query formatter"
+        ],
+        "seo": {
+            "title": "Free SQL Visualizer & Formatter — Format SQL Online | ToolsForce",
+            "description": "Paste any SQL query to format, highlight, and visualize its logical structure instantly. Supports SELECT, INSERT, UPDATE, DELETE and more — free, no signup.",
+            "canonical": "/code/sql-visualizer"
+        },
+        "howToUse": [
+            "Paste your raw SQL query into the input panel",
+            "Choose a dialect (Standard SQL, MySQL, PostgreSQL, etc.)",
+            "Click Format — the output panel shows your beautified SQL with clause highlighting",
+            "Copy or download the formatted SQL with one click"
+        ],
+        "features": [
+            "Supports Standard SQL, MySQL, PostgreSQL, BigQuery, DB2, Hive, MariaDB, PL/SQL, SQLite and TransactSQL dialects",
+            "Color-coded clause breakdown — SELECT, FROM, WHERE, JOIN, GROUP BY, ORDER BY, LIMIT",
+            "Keyword uppercase normalization",
+            "Copy and Download buttons built in",
+            "Runs entirely in your browser — no server, no data sent"
+        ],
+        "faq": [
+            {
+                "q": "Is my SQL query sent to a server?",
+                "a": "No — formatting happens entirely in your browser using the sql-formatter library. Your queries never leave your device."
+            },
+            {
+                "q": "Which SQL dialects are supported?",
+                "a": "Standard SQL, MySQL, PostgreSQL, BigQuery, DB2, Hive, MariaDB, PL/SQL, SQLite, and TransactSQL."
+            },
+            {
+                "q": "Does it validate my SQL?",
+                "a": "No — it formats and highlights structure only. Validation against a live database is not performed."
+            },
+            {
+                "q": "Can I format very large queries?",
+                "a": "Yes — the formatter runs client-side and handles large queries well. For extremely long scripts consider splitting them."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-to-sql"
+        ],
+        "engineComponent": "SqlVisualizerTool"
+    },
+    {
+        "slug": "code-screenshot",
+        "category": "code",
+        "title": "Code Screenshot Beautifier",
+        "shortDescription": "Turn any code snippet into a beautiful, shareable screenshot — pick a theme, background and font size, then export as PNG.",
+        "icon": "PhotoCamera",
+        "keywords": [
+            "code screenshot",
+            "code to image",
+            "code beautifier",
+            "code snippet screenshot",
+            "carbon alternative",
+            "ray.so alternative"
+        ],
+        "seo": {
+            "title": "Free Code Screenshot Beautifier — Code to Image | ToolsForce",
+            "description": "Paste any code and generate a beautiful screenshot with syntax highlighting. Choose from 8 themes, custom backgrounds, and export at 2× resolution. Free, no signup.",
+            "canonical": "/code/code-screenshot-beautifier"
+        },
+        "howToUse": [
+            "Paste your code into the editor",
+            "Pick a language, theme and background",
+            "Optionally click Auto Format to beautify the code first",
+            "Click Download PNG to save the screenshot"
+        ],
+        "features": [
+            "8 professional themes — One Dark, Dracula, GitHub Light, Monokai, Night Owl, Nord, Solarized, Catppuccin",
+            "Syntax highlighting for 14+ languages",
+            "Auto-formatter for JSON, SQL, JavaScript and TypeScript",
+            "Customisable background, padding, font size and corner radius",
+            "Export at 1×, 2× or 3× resolution — full code, nothing cropped",
+            "Line numbers and macOS window dots toggle",
+            "Runs entirely in your browser — nothing is uploaded"
+        ],
+        "faq": [
+            {
+                "q": "Is any code sent to a server?",
+                "a": "No — highlighting, formatting and image export all happen in your browser using client-side libraries."
+            },
+            {
+                "q": "Why does Auto Format only work for some languages?",
+                "a": "JSON uses the built-in JSON.parse, SQL uses sql-formatter, and JS/TS uses a lightweight auto-indent. Full Prettier support would require a server round-trip."
+            },
+            {
+                "q": "The export cuts off my code — what do I do?",
+                "a": "The exporter captures the full scroll height of the preview, so the entire code block is always included. Try exporting at 2× for sharper images."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "sql-visualizer",
+            "console-color-generator"
+        ],
+        "engineComponent": "CodeScreenshotBeautifierTool"
     }
 ]

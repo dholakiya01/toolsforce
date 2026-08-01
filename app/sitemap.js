@@ -3,7 +3,7 @@ import { categories } from '@/constants/categories';
 import { getAllTools } from '@/lib/tools/registry';
 
 export default function sitemap() {
-  const staticRoutes = ['', '/tools', '/about', '/contact'].map((path) => ({
+  const staticRoutes = ['', '/tools', '/about', '/category'].map((path) => ({
     url: `${siteConfig.url}${path}`,
     lastModified: new Date(),
   }));
