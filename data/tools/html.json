@@ -5,7 +5,12 @@
     "title": "HTML Preview",
     "shortDescription": "Paste raw HTML and see a live, sandboxed render instantly.",
     "icon": "Code",
-    "keywords": ["html preview", "html renderer", "live html editor", "html viewer"],
+    "keywords": [
+      "html preview",
+      "html renderer",
+      "live html editor",
+      "html viewer"
+    ],
     "seo": {
       "title": "Free Online HTML Preview Tool | ToolsForce",
       "description": "Paste HTML and preview it live in a sandboxed iframe. Great for quick email/newsletter checks, snippet testing, and debugging markup.",
@@ -23,10 +28,20 @@
       "No signup, no watermark"
     ],
     "faq": [
-      { "q": "Is my HTML sent anywhere?", "a": "No. Everything renders locally in your browser inside a sandboxed iframe." },
-      { "q": "Will JavaScript inside my HTML run?", "a": "Yes, inside the sandboxed preview frame only — it cannot access the parent page." }
+      {
+        "q": "Is my HTML sent anywhere?",
+        "a": "No. Everything renders locally in your browser inside a sandboxed iframe."
+      },
+      {
+        "q": "Will JavaScript inside my HTML run?",
+        "a": "Yes, inside the sandboxed preview frame only — it cannot access the parent page."
+      }
     ],
-    "relatedTools": ["image-to-base64", "base64-to-image", "code-screenshot-beautifier"],
+    "relatedTools": [
+      "image-to-base64",
+      "base64-to-image",
+      "code-screenshot-beautifier"
+    ],
     "engineComponent": "HtmlPreviewTool"
   },
   {
@@ -85,5 +100,129 @@
       "json-to-typescript"
     ],
     "engineComponent": "CodeScreenshotBeautifierTool"
+  },
+  {
+    "slug": "responsive-breakpoint-preview",
+    "category": "html",
+    "title": "Responsive Breakpoint Preview",
+    "shortDescription": "Preview any URL across 7 device breakpoints — mobile to desktop — with zoom, orientation toggle, compare-all view, and framework reference.",
+    "icon": "DevicesOther",
+    "keywords": [
+      "responsive design tester",
+      "breakpoint preview",
+      "mobile preview tool",
+      "responsive checker",
+      "screen size tester",
+      "viewport preview"
+    ],
+    "seo": {
+      "title": "Free Responsive Breakpoint Preview — Test Any Website on Any Screen | ToolsForce",
+      "description": "Enter any URL and preview it across 7 device breakpoints from 320px to 1440px. Supports Tailwind CSS, Bootstrap and MUI breakpoints. Free, no signup.",
+      "canonical": "/generator/responsive-breakpoint-preview"
+    },
+    "howToUse": [
+      "Enter any public URL in the address bar and click Preview",
+      "Select a breakpoint pill — Mobile S (320px) through Desktop L (1440px)",
+      "Switch the Framework selector to see Tailwind, Bootstrap or MUI breakpoint labels",
+      "Toggle orientation for landscape mode, or enter a custom width × height",
+      "Click Compare all to see every breakpoint simultaneously — click a panel to inspect it"
+    ],
+    "features": [
+      "7 preset breakpoints: 320, 375, 425, 768, 1024, 1280, 1440px",
+      "Compare-all view — every breakpoint rendered side by side",
+      "Tailwind CSS, Bootstrap and MUI breakpoint reference built in",
+      "Portrait / landscape orientation toggle",
+      "Custom width × height input",
+      "Zoom levels from 25% to 100%",
+      "Pixel ruler on the preview frame",
+      "Breakpoint reference table — click any row to jump to that size",
+      "Copy current size to clipboard"
+    ],
+    "faq": [
+      {
+        "q": "Why doesn't the preview load some websites?",
+        "a": "Many sites set X-Frame-Options or Content-Security-Policy headers that block embedding in iframes. This is a browser-level security restriction — the tool cannot work around it for those sites."
+      },
+      {
+        "q": "Which frameworks' breakpoints are shown?",
+        "a": "Tailwind CSS (sm/md/lg/xl/2xl), Bootstrap 5 (xs/sm/md/lg/xl/xxl), and MUI / Material UI (xs/sm/md/lg/xl). Switch the Framework dropdown to compare."
+      },
+      {
+        "q": "Can I test my localhost?",
+        "a": "Yes — type http://localhost:3000 (or your local port) directly in the URL bar. The preview loads it in an iframe inside the same browser."
+      },
+      {
+        "q": "What does the zoom control do?",
+        "a": "It scales the iframe display so you can see larger breakpoints (e.g. 1440px) within the tool's panel. The actual viewport fed to the website stays at the selected pixel width."
+      }
+    ],
+    "relatedTools": [
+      "html-preview",
+      "code-screenshot-beautifier"
+    ],
+    "engineComponent": "ResponsiveBreakpointPreviewTool"
+  },
+  {
+    "slug": "html-text-extractor",
+    "category": "html",
+    "title": "HTML Text Extractor",
+    "shortDescription": "Paste any HTML and instantly extract clean, readable plain text — strip tags, decode entities, and copy or download the result.",
+    "icon": "FileText",
+    "keywords": [
+      "html to text",
+      "strip html tags",
+      "extract text from html",
+      "html text converter",
+      "remove html tags",
+      "html cleaner"
+    ],
+    "seo": {
+      "title": "Free HTML Text Extractor — Strip Tags & Get Plain Text | ToolsForce",
+      "description": "Paste any HTML and instantly extract clean plain text. Strips tags, decodes HTML entities, removes scripts and styles, preserves line breaks and table structure. Free, runs entirely in your browser.",
+      "canonical": "/code/html-text-extractor"
+    },
+    "howToUse": [
+      "Paste your HTML markup into the input editor",
+      "Toggle extraction options — strip scripts, preserve line breaks, extract link URLs, and more",
+      "The plain text output updates live as you type or change options",
+      "Copy the result or download it as a .txt file"
+    ],
+    "features": [
+      "Strips all HTML tags and returns clean plain text instantly",
+      "Decodes HTML entities — &amp;, &nbsp;, &copy;, numeric codes, and more",
+      "Removes <script> and <style> blocks so code never leaks into output",
+      "Strips HTML comments automatically",
+      "Preserves line breaks for block-level elements — p, div, h1–h6, li, br, hr",
+      "Optional link URL extraction — appends [href] inline after anchor text",
+      "Optional image alt text inclusion",
+      "Optional table structure preservation with pipe-delimited columns",
+      "Collapses redundant whitespace and blank lines",
+      "Live stats — word count, character count, lines, and tags removed",
+      "Runs entirely in your browser — no HTML is uploaded"
+    ],
+    "faq": [
+      {
+        "q": "Is my HTML sent to a server?",
+        "a": "No — all extraction happens client-side in your browser using pure JavaScript. Nothing is uploaded or logged."
+      },
+      {
+        "q": "Does it handle malformed or partial HTML?",
+        "a": "Yes — the extractor uses regex-based parsing rather than a DOM parser, so it works on fragments, email templates, and incomplete markup without throwing errors."
+      },
+      {
+        "q": "What HTML entities are decoded?",
+        "a": "All common named entities (&amp;, &lt;, &gt;, &quot;, &nbsp;, &copy;, &reg;, &trade;) plus any decimal (&#160;) and hexadecimal (&#xA0;) numeric character references."
+      },
+      {
+        "q": "Can I use this to extract text from email HTML?",
+        "a": "Yes — email HTML is one of the most common use cases. The extractor handles inline styles, nested tables, and the unusual structure typical of HTML email templates."
+      }
+    ],
+    "relatedTools": [
+      "console-log-cleaner",
+      "code-screenshot-beautifier",
+      "json-formatter"
+    ],
+    "engineComponent": "HtmlTextExtractorTool"
   }
 ]

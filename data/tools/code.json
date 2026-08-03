@@ -424,5 +424,127 @@
             "console-color-generator"
         ],
         "engineComponent": "CodeScreenshotBeautifierTool"
+    },
+    {
+        "slug": "console-log-cleaner",
+        "category": "code",
+        "title": "Console Log Cleaner",
+        "shortDescription": "Remove or comment out console statements from your code in one click — filter by type, preview a diff, and export clean code instantly.",
+        "icon": "Terminal",
+        "keywords": [
+            "console log remover",
+            "remove console.log",
+            "strip console statements",
+            "clean javascript code",
+            "console cleaner",
+            "debug log stripper"
+        ],
+        "seo": {
+            "title": "Free Console Log Cleaner — Remove console.log & More | ToolsForce",
+            "description": "Paste your JavaScript or TypeScript code and instantly strip console.log, console.error, console.warn, console.dir, and 14 other console methods. Filter by type, comment out instead of delete, preview a diff, and export clean code. Free, runs in your browser.",
+            "canonical": "/code/console-log-cleaner"
+        },
+        "howToUse": [
+            "Paste your JavaScript or TypeScript code into the input editor",
+            "Check or uncheck the console methods you want to remove",
+            "Choose Remove Lines to delete them or Comment Out to preserve them as comments",
+            "Toggle Show Diff to see exactly what changed",
+            "Copy or download the cleaned code"
+        ],
+        "features": [
+            "18 console methods supported — log, error, warn, info, dir, table, debug, trace, group, groupEnd, groupCollapsed, time, timeEnd, timeLog, count, countReset, assert, clear",
+            "Color-coded checkboxes grouped by severity and type",
+            "Two clean modes — Remove Lines or Comment Out",
+            "Live diff view with strikethrough highlighting of removed statements",
+            "Per-method stats panel showing how many of each type were stripped",
+            "Handles nested parentheses — complex multi-arg calls are captured correctly",
+            "Runs entirely in your browser — no code is uploaded"
+        ],
+        "faq": [
+            {
+                "q": "Is my code sent to a server?",
+                "a": "No — all processing happens client-side in your browser using regex-based parsing. Nothing is uploaded."
+            },
+            {
+                "q": "What is the difference between Remove Lines and Comment Out?",
+                "a": "Remove Lines deletes the console statement entirely and collapses the blank line. Comment Out prepends // [removed] so you can review what was stripped before committing."
+            },
+            {
+                "q": "Does it handle multi-line or nested console calls?",
+                "a": "Yes — the cleaner uses a recursive-depth regex that correctly matches console calls with nested function calls and template literals up to 5 levels deep."
+            },
+            {
+                "q": "Can I clean TypeScript files?",
+                "a": "Yes — console statements are identical in TypeScript and JavaScript, so the cleaner works on .ts and .tsx files without any extra configuration."
+            }
+        ],
+        "relatedTools": [
+            "code-screenshot-beautifier",
+            "sql-visualizer",
+            "json-formatter"
+        ],
+        "engineComponent": "ConsoleLogCleanerTool"
+    },
+    {
+        "slug": "api-mock-generator",
+        "category": "code",
+        "title": "API Mock Generator",
+        "shortDescription": "Design a schema, pick field types, and instantly generate realistic mock JSON responses with cURL and JS Fetch snippets.",
+        "icon": "Api",
+        "keywords": [
+            "api mock generator",
+            "fake api data",
+            "mock json generator",
+            "mock rest api",
+            "json data generator",
+            "fake data generator"
+        ],
+        "seo": {
+            "title": "Free API Mock Generator — Fake JSON Data & REST API Responses | ToolsForce",
+            "description": "Build a custom schema, choose from 30+ field types, and generate realistic mock API responses as JSON. Includes cURL and JS Fetch snippets. Free, runs in your browser.",
+            "canonical": "/generator/api-mock-generator"
+        },
+        "howToUse": [
+            "Define your schema by adding fields — name each field and pick its type (UUID, email, date, price, and more)",
+            "Set how many records you want and whether to wrap in a response envelope",
+            "Click Generate Mock to produce realistic JSON",
+            "Copy the JSON, or switch to the cURL / JS Fetch tabs for ready-to-use request snippets",
+            "Download the output as a file for use in your project"
+        ],
+        "features": [
+            "30+ field types — UUID, name, email, phone, address, date, price, image URL, lorem paragraph, arrays and more",
+            "Add unlimited fields with custom ordering",
+            "Configurable record count (1–100)",
+            "Optional response envelope with custom array key and meta block",
+            "HTTP method and endpoint labels for context",
+            "Status code selector",
+            "Three output tabs: JSON Response, cURL snippet, JS Fetch snippet",
+            "Response stats — record count, field count, file size, status",
+            "Download as .json, .sh, or .js"
+        ],
+        "faq": [
+            {
+                "q": "Is any data sent to a server?",
+                "a": "No — all data is generated in your browser using JavaScript. Nothing is uploaded or stored."
+            },
+            {
+                "q": "Can I add my own custom values?",
+                "a": "Yes — choose the 'Custom Value' field type and enter any static value you want repeated across records."
+            },
+            {
+                "q": "What does 'Wrap in envelope' mean?",
+                "a": "Instead of returning a bare array, the response is wrapped in an object with a 'success', 'status', your chosen array key, and a 'meta' block containing pagination info — a common REST API pattern."
+            },
+            {
+                "q": "Can I use the generated data as a mock API?",
+                "a": "Download the JSON and serve it with any static file server, or paste it into tools like JSON Server, MSW, or Mockoon."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-to-typescript",
+            "json-to-sql-table"
+        ],
+        "engineComponent": "ApiMockGeneratorTool"
     }
 ]
