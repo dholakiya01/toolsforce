@@ -1,0 +1,66 @@
+[
+    {
+        "slug": "meta-tags-extractor",
+        "category": "seo",
+        "title": "Meta Tags Extractor",
+        "shortDescription": "Extract and analyze meta tags from any URL or raw HTML. Preview Open Graph, Twitter Cards, SEO tags, and more.",
+        "icon": "🏷️",
+        "keywords": [
+            "meta tags",
+            "meta extractor",
+            "open graph",
+            "twitter card",
+            "seo tags",
+            "html meta",
+            "og tags",
+            "meta description",
+            "meta title",
+            "seo analyzer",
+            "head tags",
+            "html parser"
+        ],
+        "seo": {
+            "title": "Meta Tags Extractor – Extract & Analyze HTML Meta Tags Online",
+            "description": "Free online meta tags extractor. Paste a URL or raw HTML to instantly extract Open Graph, Twitter Card, SEO, and all other meta tags. Preview how your page looks on social media.",
+            "canonicalUrl": "https://toolsforce.dev/tools/meta-tags-extractor"
+        },
+        "howToUse": [
+            "Paste a URL or raw HTML into the input field.",
+            "Click 'Extract Tags' to parse all meta information.",
+            "Browse grouped results: SEO, Open Graph, Twitter Card, and other tags.",
+            "Use the social preview to see how your page appears on platforms.",
+            "Copy individual tag values or download the full report as JSON."
+        ],
+        "features": [
+            "Extract meta tags from a live URL by fetching via proxy, or paste raw HTML directly for instant offline parsing.",
+            "Results are organized into SEO, Open Graph, Twitter Card, and Other categories for easy scanning.",
+            "See a live preview of how your page appears on platforms.",
+            "Instantly spot missing critical tags like og:image, description, or canonical with color-coded warnings.",
+            "Copy any individual tag value with one click, or export the full tag set as a structured JSON file."
+        ],
+        "faq": [
+            {
+                "q": "Can I extract meta tags from a live website?",
+                "a": "Yes. Enter the full URL (including https://) and the tool will attempt to fetch and parse the page. Note that some sites block cross-origin requests; for those, paste the raw HTML instead."
+            },
+            {
+                "q": "What types of meta tags are detected?",
+                "a": "The tool extracts standard SEO tags (title, description, canonical, robots), Open Graph tags (og:title, og:image, og:description, etc.), Twitter Card tags, viewport, charset, and all other custom meta tags."
+            },
+            {
+                "q": "Why is the URL fetch failing for some sites?",
+                "a": "Many websites include CORS headers that prevent direct browser fetching. In these cases, copy the page source (Ctrl+U in most browsers) and paste the raw HTML into the HTML tab."
+            },
+            {
+                "q": "Is my HTML or URL data stored?",
+                "a": "No. All parsing happens client-side in your browser. No data is sent to any server."
+            }
+        ],
+        "relatedTools": [
+            "html-text-extractor",
+            "api-mock-generator",
+            "console-log-cleaner"
+        ],
+        "engineComponent": "MetaTagsExtractorEngine"
+    }
+]
