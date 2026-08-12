@@ -224,5 +224,68 @@
       "json-formatter"
     ],
     "engineComponent": "HtmlTextExtractorTool"
+  },
+  {
+    "slug": "responsive",
+    "category": "html",
+    "title": "Responsive Mockup Generator",
+    "shortDescription": "Paste any HTML and instantly extract clean, readable plain text — strip tags, decode entities, and copy or download the result.",
+    "icon": "FileText",
+    "keywords": [
+      "html to text",
+      "strip html tags",
+      "extract text from html",
+      "html text converter",
+      "remove html tags",
+      "html cleaner"
+    ],
+    "seo": {
+      "title": "Free HTML Text Extractor — Strip Tags & Get Plain Text | ToolsForce",
+      "description": "Paste any HTML and instantly extract clean plain text. Strips tags, decodes HTML entities, removes scripts and styles, preserves line breaks and table structure. Free, runs entirely in your browser.",
+      "canonical": "/code/html-text-extractor"
+    },
+    "howToUse": [
+      "Paste your HTML markup into the input editor",
+      "Toggle extraction options — strip scripts, preserve line breaks, extract link URLs, and more",
+      "The plain text output updates live as you type or change options",
+      "Copy the result or download it as a .txt file"
+    ],
+    "features": [
+      "Strips all HTML tags and returns clean plain text instantly",
+      "Decodes HTML entities — &amp;, &nbsp;, &copy;, numeric codes, and more",
+      "Removes <script> and <style> blocks so code never leaks into output",
+      "Strips HTML comments automatically",
+      "Preserves line breaks for block-level elements — p, div, h1–h6, li, br, hr",
+      "Optional link URL extraction — appends [href] inline after anchor text",
+      "Optional image alt text inclusion",
+      "Optional table structure preservation with pipe-delimited columns",
+      "Collapses redundant whitespace and blank lines",
+      "Live stats — word count, character count, lines, and tags removed",
+      "Runs entirely in your browser — no HTML is uploaded"
+    ],
+    "faq": [
+      {
+        "q": "Is my HTML sent to a server?",
+        "a": "No — all extraction happens client-side in your browser using pure JavaScript. Nothing is uploaded or logged."
+      },
+      {
+        "q": "Does it handle malformed or partial HTML?",
+        "a": "Yes — the extractor uses regex-based parsing rather than a DOM parser, so it works on fragments, email templates, and incomplete markup without throwing errors."
+      },
+      {
+        "q": "What HTML entities are decoded?",
+        "a": "All common named entities (&amp;, &lt;, &gt;, &quot;, &nbsp;, &copy;, &reg;, &trade;) plus any decimal (&#160;) and hexadecimal (&#xA0;) numeric character references."
+      },
+      {
+        "q": "Can I use this to extract text from email HTML?",
+        "a": "Yes — email HTML is one of the most common use cases. The extractor handles inline styles, nested tables, and the unusual structure typical of HTML email templates."
+      }
+    ],
+    "relatedTools": [
+      "console-log-cleaner",
+      "code-screenshot-beautifier",
+      "json-formatter"
+    ],
+    "engineComponent": "ResponsivemockupgeneratorTool"
   }
 ]

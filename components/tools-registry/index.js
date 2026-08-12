@@ -19,6 +19,7 @@ export const toolRegistry = {
   HtmlPreviewTool: dynamic(() => import('./html/html-preview/HtmlPreviewTool')),
   ResponsiveBreakpointPreviewTool: dynamic(() => import('./html/responsive-breakpoint-preview/ResponsiveBreakpointPreviewTool')),
   HtmlTextExtractorTool: dynamic(() => import('./html/html-text-extractor/HtmlTextExtractorTool')),
+  ResponsivemockupgeneratorTool: dynamic(() => import('./html/responsive-mockup/ResponsivemockupgeneratorTool')),
 
   // Generator
   QrCodeGeneratorTool: dynamic(() => import('./generator/qr-code-generator/QrCodeGeneratorTool')),
@@ -51,6 +52,7 @@ export const toolRegistry = {
   CodeScreenshotBeautifierTool: dynamic(() => import('./code-screenshot-beautifier/CodeScreenshotBeautifierTool')),
   ConsoleLogCleanerTool: dynamic(() => import('./code/console-log-cleaner/ConsoleLogCleanerTool')),
   ApiMockGeneratorTool: dynamic(() => import('./code/api-mock-generator/ApiMockGeneratorTool')),
+  CronSchedulerTool: dynamic(() => import('./code/cron-scheduler/CronSchedulerTool')),
 
   // Bussiness Tools
   InvoiceGeneratorTool: dynamic(() => import('./bussiness/invoice-generator/InvoiceGeneratorTool')),

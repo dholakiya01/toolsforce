@@ -546,5 +546,77 @@
             "json-to-sql-table"
         ],
         "engineComponent": "ApiMockGeneratorTool"
+    },
+    {
+        "slug": "cron-scheduler",
+        "category": "code",
+        "title": "Cron Job Scheduler",
+        "shortDescription": "Build cron schedules visually — pick fields, set intervals, and instantly see the expression, plain-English description, and next scheduled run times.",
+        "icon": "Clock",
+        "keywords": [
+            "cron job scheduler",
+            "cron expression generator",
+            "cron builder",
+            "cron syntax",
+            "task scheduler",
+            "cron expression editor",
+            "linux cron",
+            "schedule job"
+        ],
+        "seo": {
+            "title": "Free Cron Job Scheduler & Expression Builder | ToolsForce",
+            "description": "Build cron expressions visually without memorising syntax. Pick minutes, hours, days, months, and weekdays — get the expression, a plain-English explanation, and the next 6 run times instantly. Free, runs in your browser.",
+            "canonical": "/devtools/cron-scheduler"
+        },
+        "howToUse": [
+            "Choose a Quick Preset to start from a common schedule, or switch to Visual Builder to configure each field individually",
+            "For each field — Minute, Hour, Day of Month, Month, Day of Week — pick a mode: Every, Every N, Range, or specific values",
+            "Watch the plain-English description update live so you can confirm the schedule is exactly what you intended",
+            "Copy the cron expression from the output panel for use in your server, CI pipeline, or task runner",
+            "Check the Next 6 Scheduled Runs panel to verify the upcoming execution times before deploying"
+        ],
+        "features": [
+            "Visual field builder — Minute, Hour, Day of Month, Month, Day of Week with Every / Every N / Range / Pick modes",
+            "10 Quick Presets for the most common schedules (every minute, hourly, daily, weekdays, weekends, monthly and more)",
+            "Raw expression mode for developers who already know cron syntax",
+            "Live plain-English translation — see 'Runs at 9:00 AM on Mondays, every month' as you build",
+            "Inline validation with field-level error messages (e.g. 'Hour: 25 is out of range 0–23')",
+            "Next 6 Scheduled Runs — computed live with real dates and times",
+            "Labeled expression breakdown — each of the 5 fields annotated below the output",
+            "Copy expression to clipboard in one click",
+            "Field reference table always visible — allowed values for all 5 fields"
+        ],
+        "faq": [
+            {
+                "q": "Do I need to know cron syntax to use this tool?",
+                "a": "No — the Visual Builder lets you click through options for each field. The plain-English description updates live so you always know exactly what schedule you're creating."
+            },
+            {
+                "q": "What do the five cron fields mean?",
+                "a": "From left to right: Minute (0–59), Hour (0–23), Day of Month (1–31), Month (1–12), and Day of Week (0–7, where both 0 and 7 represent Sunday)."
+            },
+            {
+                "q": "What does '*/5' mean in a cron expression?",
+                "a": "The '*/' prefix means 'every N'. So '*/5' in the Minute field means every 5 minutes. Use the 'Every N' mode in the Visual Builder to generate these automatically."
+            },
+            {
+                "q": "Can I run a job on weekdays only?",
+                "a": "Yes — in the Day of Week field, switch to Range mode and select Monday (1) through Friday (5), or use the Quick Preset 'Weekdays at 8 AM' as a starting point."
+            },
+            {
+                "q": "Is any data sent to a server?",
+                "a": "No — all expression building, validation, and run-time calculation happens entirely in your browser. Nothing is stored or transmitted."
+            },
+            {
+                "q": "Can I enter a cron expression directly?",
+                "a": "Yes — switch to the Raw Expression tab, type or paste any valid 5-field cron expression, and the tool will validate it, translate it to plain English, and show the next run times."
+            }
+        ],
+        "relatedTools": [
+            "api-mock-generator",
+            "json-formatter",
+            "sql-visualizer"
+        ],
+        "engineComponent": "CronSchedulerTool"
     }
 ]
