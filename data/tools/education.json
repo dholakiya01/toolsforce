@@ -5,7 +5,13 @@
     "title": "DSA Visualizer — Arrays, Stacks, Queues & Complexity",
     "shortDescription": "Watch sorting, searching, array operations, stack/queue operations run step by step, plus a full time-complexity reference.",
     "icon": "School",
-    "keywords": ["dsa visualizer", "sorting algorithm visualizer", "stack and queue visualizer", "time complexity cheat sheet", "learn data structures online"],
+    "keywords": [
+      "dsa visualizer",
+      "sorting algorithm visualizer",
+      "stack and queue visualizer",
+      "time complexity cheat sheet",
+      "learn data structures online"
+    ],
     "seo": {
       "title": "Free DSA Visualizer — Sorting, Stacks, Queues & Big-O | ToolsHub",
       "description": "Step through Bubble, Selection, Insertion, Quick and Merge Sort, Linear and Binary Search, array insert/delete, live Stack (push/pop/peek) and Queue (enqueue/dequeue/peek), plus a full time-complexity reference table. Free, no signup.",
@@ -25,10 +31,19 @@
       "Play/Pause with adjustable speed, or step manually"
     ],
     "faq": [
-      { "q": "Is this useful for interview prep?", "a": "Yes — seeing exactly which elements are compared and swapped at each step, plus the time complexity of each operation, is a common way to build intuition before whiteboard interviews." },
-      { "q": "Will more data structures be added?", "a": "Arrays, stacks and queues are covered here — linked lists and trees have their own dedicated visualizers." }
+      {
+        "q": "Is this useful for interview prep?",
+        "a": "Yes — seeing exactly which elements are compared and swapped at each step, plus the time complexity of each operation, is a common way to build intuition before whiteboard interviews."
+      },
+      {
+        "q": "Will more data structures be added?",
+        "a": "Arrays, stacks and queues are covered here — linked lists and trees have their own dedicated visualizers."
+      }
     ],
-    "relatedTools": ["linked-list-visualizer", "tree-visualizer"],
+    "relatedTools": [
+      "linked-list-visualizer",
+      "tree-visualizer"
+    ],
     "engineComponent": "DsaVisualizerTool"
   },
   {
@@ -37,7 +52,13 @@
     "title": "Recursion Visualizer",
     "shortDescription": "Watch the call stack grow and unwind step by step for Factorial, Fibonacci, Sum of Digits, Power and GCD.",
     "icon": "School",
-    "keywords": ["recursion visualizer", "call stack visualizer", "recursion tree", "learn recursion online", "recursive function visualization"],
+    "keywords": [
+      "recursion visualizer",
+      "call stack visualizer",
+      "recursion tree",
+      "learn recursion online",
+      "recursive function visualization"
+    ],
     "seo": {
       "title": "Free Recursion & Call Stack Visualizer | ToolsHub",
       "description": "See exactly how recursive calls stack up and return values for Factorial, Fibonacci, Sum of Digits, Power and GCD — step by step, with play/pause and speed control.",
@@ -55,10 +76,19 @@
       "Play/Pause with adjustable speed, or step manually"
     ],
     "faq": [
-      { "q": "Why is Fibonacci limited to a small n?", "a": "Naive recursive Fibonacci makes an exponential number of calls — keeping n small keeps the stack visualization readable instead of generating thousands of steps." },
-      { "q": "How is this different from the DSA Visualizer?", "a": "This tool focuses specifically on how recursive calls stack up and return, rather than sorting/searching arrays or stack/queue operations." }
+      {
+        "q": "Why is Fibonacci limited to a small n?",
+        "a": "Naive recursive Fibonacci makes an exponential number of calls — keeping n small keeps the stack visualization readable instead of generating thousands of steps."
+      },
+      {
+        "q": "How is this different from the DSA Visualizer?",
+        "a": "This tool focuses specifically on how recursive calls stack up and return, rather than sorting/searching arrays or stack/queue operations."
+      }
     ],
-    "relatedTools": ["dsa-visualizer", "tree-visualizer"],
+    "relatedTools": [
+      "dsa-visualizer",
+      "tree-visualizer"
+    ],
     "engineComponent": "Recursionvisualizertool"
   },
   {
@@ -67,7 +97,12 @@
     "title": "Linked List Visualizer",
     "shortDescription": "Insert, delete, search and reverse a singly linked list, watching each node and pointer update step by step.",
     "icon": "School",
-    "keywords": ["linked list visualizer", "linked list animation", "learn linked list online", "singly linked list tool"],
+    "keywords": [
+      "linked list visualizer",
+      "linked list animation",
+      "learn linked list online",
+      "singly linked list tool"
+    ],
     "seo": {
       "title": "Free Linked List Visualizer | ToolsHub",
       "description": "Insert at head/tail/index, delete, search and reverse a singly linked list — watching traversal and pointer relinking step by step. Free, no signup.",
@@ -85,9 +120,15 @@
       "Reverse with step-by-step pointer-flip animation"
     ],
     "faq": [
-      { "q": "Does this cover doubly linked lists?", "a": "Not yet — this starts with the singly linked list, which is what most courses teach first." }
+      {
+        "q": "Does this cover doubly linked lists?",
+        "a": "Not yet — this starts with the singly linked list, which is what most courses teach first."
+      }
     ],
-    "relatedTools": ["dsa-visualizer", "tree-visualizer"],
+    "relatedTools": [
+      "dsa-visualizer",
+      "tree-visualizer"
+    ],
     "engineComponent": "LinkedListVisualizerTool"
   },
   {
@@ -96,7 +137,13 @@
     "title": "Binary Search Tree Visualizer",
     "shortDescription": "Insert, search and traverse a binary search tree, watching comparisons and the tree shape update step by step.",
     "icon": "School",
-    "keywords": ["binary search tree visualizer", "bst visualizer", "tree traversal visualizer", "learn trees online", "inorder preorder postorder visualizer"],
+    "keywords": [
+      "binary search tree visualizer",
+      "bst visualizer",
+      "tree traversal visualizer",
+      "learn trees online",
+      "inorder preorder postorder visualizer"
+    ],
     "seo": {
       "title": "Free Binary Search Tree (BST) Visualizer | ToolsHub",
       "description": "Insert and search values, and run inorder/preorder/postorder/level-order traversals on a binary search tree — with a clean auto-layout and step-by-step playback. Free, no signup.",
@@ -114,10 +161,83 @@
       "Automatic, non-overlapping tree layout for any shape"
     ],
     "faq": [
-      { "q": "Does it rebalance the tree?", "a": "No — this is a plain (unbalanced) binary search tree, matching how it's usually taught before self-balancing trees like AVL or Red-Black." },
-      { "q": "Can I delete a node?", "a": "Not yet — insert, search and the 4 traversals are covered first; deletion may be added later." }
+      {
+        "q": "Does it rebalance the tree?",
+        "a": "No — this is a plain (unbalanced) binary search tree, matching how it's usually taught before self-balancing trees like AVL or Red-Black."
+      },
+      {
+        "q": "Can I delete a node?",
+        "a": "Not yet — insert, search and the 4 traversals are covered first; deletion may be added later."
+      }
     ],
-    "relatedTools": ["linked-list-visualizer", "dsa-visualizer"],
+    "relatedTools": [
+      "linked-list-visualizer",
+      "dsa-visualizer"
+    ],
     "engineComponent": "TreeVisualizerTool"
+  },
+  {
+    "slug": "event-loop-visualizer",
+    "category": "education",
+    "title": "JavaScript Event Loop Visualizer",
+    "shortDescription": "Step through JavaScript's event loop interactively. See exactly how the Call Stack, Web APIs, Task Queue, and Microtask Queue work together.",
+    "icon": "🔄",
+    "keywords": [
+      "event loop",
+      "javascript event loop",
+      "call stack",
+      "task queue",
+      "microtask queue",
+      "web apis",
+      "promises",
+      "setTimeout",
+      "async javascript",
+      "js visualizer",
+      "concurrency model",
+      "js internals"
+    ],
+    "seo": {
+      "title": "JavaScript Event Loop Visualizer – Interactive Step-by-Step Learning",
+      "description": "Understand JavaScript's event loop visually. Step through real code examples and watch the Call Stack, Web APIs, Microtask Queue, and Task Queue animate in real time.",
+      "canonical": "/education/event-loop-visualizer/"
+    },
+    "howToUse": [
+      "Pick a preset example or write your own JavaScript code.",
+      "Press 'Run' to start the visualization.",
+      "Use 'Step' to advance one operation at a time, or 'Auto Play' to animate.",
+      "Watch the Call Stack, Web APIs, Microtask Queue, and Task Queue update live.",
+      "Read the explanation panel to understand what's happening at each step."
+    ],
+    "features": [
+      "Advance through your code one operation at a time to see exactly how JavaScript processes each line.",
+      "Watch items enter and leave the Call Stack, Web APIs, Microtask Queue, and Task Queue in real time with smooth animations.",
+      "Learn from curated examples covering setTimeout, Promises, async/await, queueMicrotask, and mixed async patterns.",
+      "Every step comes with a plain-English explanation of what JavaScript is doing and why — perfect for learning.",
+      "Let the visualization run automatically at a controlled speed to see the full execution flow without clicking."
+    ],
+    "faq": [
+      {
+        "q": "What is the JavaScript event loop?",
+        "a": "The event loop is JavaScript's mechanism for handling asynchronous operations. JavaScript is single-threaded, so only one thing runs at a time on the Call Stack. The event loop continuously checks whether the Call Stack is empty, and if so, moves callbacks from the Microtask Queue (Promises) or Task Queue (setTimeout, I/O) onto the stack to execute."
+      },
+      {
+        "q": "What's the difference between the Microtask Queue and the Task Queue?",
+        "a": "Microtasks (Promise callbacks, queueMicrotask) have higher priority than tasks (setTimeout, setInterval, I/O). After each task completes, the event loop drains the entire Microtask Queue before picking the next task. This means Promise chains always resolve before the next setTimeout fires."
+      },
+      {
+        "q": "Why does setTimeout(fn, 0) not run immediately?",
+        "a": "Even with a 0ms delay, setTimeout schedules a callback in the Task Queue. The event loop only picks it up after the current Call Stack is empty and all microtasks have been flushed. So synchronous code and Promises always run first."
+      },
+      {
+        "q": "Can I paste my own code?",
+        "a": "This visualizer uses a curated set of examples and a simulated execution model to accurately demonstrate event loop behavior. Arbitrary code execution would require a full JS runtime, but you can study the patterns shown and apply them to your own code."
+      }
+    ],
+    "relatedTools": [
+      "console-log-cleaner",
+      "html-text-extractor",
+      "meta-tags-extractor"
+    ],
+    "engineComponent": "Eventloopvisualizerengine"
   }
 ]
