@@ -314,5 +314,237 @@
             "json-tree-visualizer"
         ],
         "engineComponent": "TextToJsonConverterTool"
+    },
+    {
+        "slug": "sql-visualizer",
+        "category": "code",
+        "title": "SQL Visualizer",
+        "shortDescription": "Paste any SQL query, get it formatted, highlighted, and broken down into its logical clauses.",
+        "icon": "TableView",
+        "keywords": [
+            "sql formatter",
+            "sql beautifier",
+            "sql visualizer",
+            "format sql online",
+            "sql query formatter"
+        ],
+        "seo": {
+            "title": "Free SQL Visualizer & Formatter — Format SQL Online | ToolsForce",
+            "description": "Paste any SQL query to format, highlight, and visualize its logical structure instantly. Supports SELECT, INSERT, UPDATE, DELETE and more — free, no signup.",
+            "canonical": "/code/sql-visualizer"
+        },
+        "howToUse": [
+            "Paste your raw SQL query into the input panel",
+            "Choose a dialect (Standard SQL, MySQL, PostgreSQL, etc.)",
+            "Click Format — the output panel shows your beautified SQL with clause highlighting",
+            "Copy or download the formatted SQL with one click"
+        ],
+        "features": [
+            "Supports Standard SQL, MySQL, PostgreSQL, BigQuery, DB2, Hive, MariaDB, PL/SQL, SQLite and TransactSQL dialects",
+            "Color-coded clause breakdown — SELECT, FROM, WHERE, JOIN, GROUP BY, ORDER BY, LIMIT",
+            "Keyword uppercase normalization",
+            "Copy and Download buttons built in",
+            "Runs entirely in your browser — no server, no data sent"
+        ],
+        "faq": [
+            {
+                "q": "Is my SQL query sent to a server?",
+                "a": "No — formatting happens entirely in your browser using the sql-formatter library. Your queries never leave your device."
+            },
+            {
+                "q": "Which SQL dialects are supported?",
+                "a": "Standard SQL, MySQL, PostgreSQL, BigQuery, DB2, Hive, MariaDB, PL/SQL, SQLite, and TransactSQL."
+            },
+            {
+                "q": "Does it validate my SQL?",
+                "a": "No — it formats and highlights structure only. Validation against a live database is not performed."
+            },
+            {
+                "q": "Can I format very large queries?",
+                "a": "Yes — the formatter runs client-side and handles large queries well. For extremely long scripts consider splitting them."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-to-sql"
+        ],
+        "engineComponent": "SqlVisualizerTool"
+    },
+    {
+        "slug": "code-screenshot",
+        "category": "code",
+        "title": "Code Screenshot Beautifier",
+        "shortDescription": "Turn any code snippet into a beautiful, shareable screenshot — pick a theme, background and font size, then export as PNG.",
+        "icon": "PhotoCamera",
+        "keywords": [
+            "code screenshot",
+            "code to image",
+            "code beautifier",
+            "code snippet screenshot",
+            "carbon alternative",
+            "ray.so alternative"
+        ],
+        "seo": {
+            "title": "Free Code Screenshot Beautifier — Code to Image | ToolsForce",
+            "description": "Paste any code and generate a beautiful screenshot with syntax highlighting. Choose from 8 themes, custom backgrounds, and export at 2× resolution. Free, no signup.",
+            "canonical": "/code/code-screenshot-beautifier"
+        },
+        "howToUse": [
+            "Paste your code into the editor",
+            "Pick a language, theme and background",
+            "Optionally click Auto Format to beautify the code first",
+            "Click Download PNG to save the screenshot"
+        ],
+        "features": [
+            "8 professional themes — One Dark, Dracula, GitHub Light, Monokai, Night Owl, Nord, Solarized, Catppuccin",
+            "Syntax highlighting for 14+ languages",
+            "Auto-formatter for JSON, SQL, JavaScript and TypeScript",
+            "Customisable background, padding, font size and corner radius",
+            "Export at 1×, 2× or 3× resolution — full code, nothing cropped",
+            "Line numbers and macOS window dots toggle",
+            "Runs entirely in your browser — nothing is uploaded"
+        ],
+        "faq": [
+            {
+                "q": "Is any code sent to a server?",
+                "a": "No — highlighting, formatting and image export all happen in your browser using client-side libraries."
+            },
+            {
+                "q": "Why does Auto Format only work for some languages?",
+                "a": "JSON uses the built-in JSON.parse, SQL uses sql-formatter, and JS/TS uses a lightweight auto-indent. Full Prettier support would require a server round-trip."
+            },
+            {
+                "q": "The export cuts off my code — what do I do?",
+                "a": "The exporter captures the full scroll height of the preview, so the entire code block is always included. Try exporting at 2× for sharper images."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "sql-visualizer",
+            "console-color-generator"
+        ],
+        "engineComponent": "CodeScreenshotBeautifierTool"
+    },
+    {
+        "slug": "console-log-cleaner",
+        "category": "code",
+        "title": "Console Log Cleaner",
+        "shortDescription": "Remove or comment out console statements from your code in one click — filter by type, preview a diff, and export clean code instantly.",
+        "icon": "Terminal",
+        "keywords": [
+            "console log remover",
+            "remove console.log",
+            "strip console statements",
+            "clean javascript code",
+            "console cleaner",
+            "debug log stripper"
+        ],
+        "seo": {
+            "title": "Free Console Log Cleaner — Remove console.log & More | ToolsForce",
+            "description": "Paste your JavaScript or TypeScript code and instantly strip console.log, console.error, console.warn, console.dir, and 14 other console methods. Filter by type, comment out instead of delete, preview a diff, and export clean code. Free, runs in your browser.",
+            "canonical": "/code/console-log-cleaner"
+        },
+        "howToUse": [
+            "Paste your JavaScript or TypeScript code into the input editor",
+            "Check or uncheck the console methods you want to remove",
+            "Choose Remove Lines to delete them or Comment Out to preserve them as comments",
+            "Toggle Show Diff to see exactly what changed",
+            "Copy or download the cleaned code"
+        ],
+        "features": [
+            "18 console methods supported — log, error, warn, info, dir, table, debug, trace, group, groupEnd, groupCollapsed, time, timeEnd, timeLog, count, countReset, assert, clear",
+            "Color-coded checkboxes grouped by severity and type",
+            "Two clean modes — Remove Lines or Comment Out",
+            "Live diff view with strikethrough highlighting of removed statements",
+            "Per-method stats panel showing how many of each type were stripped",
+            "Handles nested parentheses — complex multi-arg calls are captured correctly",
+            "Runs entirely in your browser — no code is uploaded"
+        ],
+        "faq": [
+            {
+                "q": "Is my code sent to a server?",
+                "a": "No — all processing happens client-side in your browser using regex-based parsing. Nothing is uploaded."
+            },
+            {
+                "q": "What is the difference between Remove Lines and Comment Out?",
+                "a": "Remove Lines deletes the console statement entirely and collapses the blank line. Comment Out prepends // [removed] so you can review what was stripped before committing."
+            },
+            {
+                "q": "Does it handle multi-line or nested console calls?",
+                "a": "Yes — the cleaner uses a recursive-depth regex that correctly matches console calls with nested function calls and template literals up to 5 levels deep."
+            },
+            {
+                "q": "Can I clean TypeScript files?",
+                "a": "Yes — console statements are identical in TypeScript and JavaScript, so the cleaner works on .ts and .tsx files without any extra configuration."
+            }
+        ],
+        "relatedTools": [
+            "code-screenshot-beautifier",
+            "sql-visualizer",
+            "json-formatter"
+        ],
+        "engineComponent": "ConsoleLogCleanerTool"
+    },
+    {
+        "slug": "api-mock-generator",
+        "category": "code",
+        "title": "API Mock Generator",
+        "shortDescription": "Design a schema, pick field types, and instantly generate realistic mock JSON responses with cURL and JS Fetch snippets.",
+        "icon": "Api",
+        "keywords": [
+            "api mock generator",
+            "fake api data",
+            "mock json generator",
+            "mock rest api",
+            "json data generator",
+            "fake data generator"
+        ],
+        "seo": {
+            "title": "Free API Mock Generator — Fake JSON Data & REST API Responses | ToolsForce",
+            "description": "Build a custom schema, choose from 30+ field types, and generate realistic mock API responses as JSON. Includes cURL and JS Fetch snippets. Free, runs in your browser.",
+            "canonical": "/generator/api-mock-generator"
+        },
+        "howToUse": [
+            "Define your schema by adding fields — name each field and pick its type (UUID, email, date, price, and more)",
+            "Set how many records you want and whether to wrap in a response envelope",
+            "Click Generate Mock to produce realistic JSON",
+            "Copy the JSON, or switch to the cURL / JS Fetch tabs for ready-to-use request snippets",
+            "Download the output as a file for use in your project"
+        ],
+        "features": [
+            "30+ field types — UUID, name, email, phone, address, date, price, image URL, lorem paragraph, arrays and more",
+            "Add unlimited fields with custom ordering",
+            "Configurable record count (1–100)",
+            "Optional response envelope with custom array key and meta block",
+            "HTTP method and endpoint labels for context",
+            "Status code selector",
+            "Three output tabs: JSON Response, cURL snippet, JS Fetch snippet",
+            "Response stats — record count, field count, file size, status",
+            "Download as .json, .sh, or .js"
+        ],
+        "faq": [
+            {
+                "q": "Is any data sent to a server?",
+                "a": "No — all data is generated in your browser using JavaScript. Nothing is uploaded or stored."
+            },
+            {
+                "q": "Can I add my own custom values?",
+                "a": "Yes — choose the 'Custom Value' field type and enter any static value you want repeated across records."
+            },
+            {
+                "q": "What does 'Wrap in envelope' mean?",
+                "a": "Instead of returning a bare array, the response is wrapped in an object with a 'success', 'status', your chosen array key, and a 'meta' block containing pagination info — a common REST API pattern."
+            },
+            {
+                "q": "Can I use the generated data as a mock API?",
+                "a": "Download the JSON and serve it with any static file server, or paste it into tools like JSON Server, MSW, or Mockoon."
+            }
+        ],
+        "relatedTools": [
+            "json-formatter",
+            "json-to-typescript",
+            "json-to-sql-table"
+        ],
+        "engineComponent": "ApiMockGeneratorTool"
     }
 ]

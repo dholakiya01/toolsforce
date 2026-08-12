@@ -16,7 +16,9 @@ export const toolRegistry = {
   VideoWatermarkTool: dynamic(() => import('./video/video-watermark/Videowatermarktool')),
 
   // HTML
-  HtmlPreviewTool: dynamic(() => import('./html-preview/HtmlPreviewTool')),
+  HtmlPreviewTool: dynamic(() => import('./html/html-preview/HtmlPreviewTool')),
+  ResponsiveBreakpointPreviewTool: dynamic(() => import('./html/responsive-breakpoint-preview/ResponsiveBreakpointPreviewTool')),
+  HtmlTextExtractorTool: dynamic(() => import('./html/html-text-extractor/HtmlTextExtractorTool')),
 
   // Generator
   QrCodeGeneratorTool: dynamic(() => import('./generator/qr-code-generator/QrCodeGeneratorTool')),
@@ -45,6 +47,10 @@ export const toolRegistry = {
   ConsoleColorGeneratorTool: dynamic(() => import('./code/console-color-generator/ConsoleColorGeneratorTool')),
   JsonTreeVisualizerTool: dynamic(() => import('./code/json-tree-visualizer/JsonTreeVisualizerTool')),
   TextToJsonConverterTool: dynamic(() => import('./code/text-to-json-converter/Texttojsonconvertertool')),
+  SqlVisualizerTool: dynamic(() => import('./code/sql-visualizer/SqlVisualizerTool')),
+  CodeScreenshotBeautifierTool: dynamic(() => import('./code-screenshot-beautifier/CodeScreenshotBeautifierTool')),
+  ConsoleLogCleanerTool: dynamic(() => import('./code/console-log-cleaner/ConsoleLogCleanerTool')),
+  ApiMockGeneratorTool: dynamic(() => import('./code/api-mock-generator/ApiMockGeneratorTool')),
 
   // Bussiness Tools
   InvoiceGeneratorTool: dynamic(() => import('./bussiness/invoice-generator/InvoiceGeneratorTool')),
