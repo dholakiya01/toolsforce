@@ -2,6 +2,8 @@
 import { useCopy } from '@/hooks/useCopy';
 
 export default function CopyButton({ text, label = 'Copy' }) {
+  console.log(text, "text...");
+
   const { copied, copy } = useCopy();
   return (
     <button

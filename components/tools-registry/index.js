@@ -76,4 +76,7 @@ export const toolRegistry = {
   Recursionvisualizertool: dynamic(() => import('./education/aa/Recursionvisualizertool')),
   LinkedListVisualizerTool: dynamic(() => import('./education/linked-list-visualizer/LinkedListVisualizerTool')),
   TreeVisualizerTool: dynamic(() => import('./education/tree-visualizer/TreeVisualizerTool')),
+
+  // SEO 
+  MetaTagsExtractorEngine: dynamic(() => import('./seo/meta-tags-extractor/MetaTagsExtractorEngine')),
 };
