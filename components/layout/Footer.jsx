@@ -34,7 +34,7 @@ export default function Footer() {
           <p className="font-mono text-xs uppercase tracking-wider text-ink/40">Legal</p>
           <ul className="mt-3 space-y-2 text-sm">
             <li><Link href="/privacy-policy" className="text-ink/70 effect-with-hover">Privacy policy</Link></li>
-            <li><Link href="/terms" className="text-ink/70 effect-with-hover">Terms</Link></li>
+            <li><Link href="/terms-of-service" className="text-ink/70 effect-with-hover">Terms</Link></li>
           </ul>
         </div>
       </div>
